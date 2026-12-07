@@ -1,0 +1,42 @@
+{
+  "method": "64-bit pHash (32x32 DCT, 8x8 low freq > median), Hamming distance to nearest train image; MD5 of cached pixels for exact matches",
+  "threshold_used_for_flag": 4,
+  "val_or_test_with_nearest_train_at_distance_le": {
+    "0": {
+      "val": 4,
+      "test": 4
+    },
+    "2": {
+      "val": 25,
+      "test": 50
+    },
+    "4": {
+      "val": 397,
+      "test": 493
+    },
+    "6": {
+      "val": 1807,
+      "test": 2213
+    },
+    "8": {
+      "val": 3562,
+      "test": 4474
+    },
+    "10": {
+      "val": 4685,
+      "test": 5876
+    }
+  },
+  "pairs_le_threshold_with_different_label": 395,
+  "exact_pixel_duplicates": {
+    "groups": 2,
+    "images": 4,
+    "groups_spanning_more_than_one_split": 2
+  },
+  "note": "pHash on chest X-rays can match different patients with similar anatomy; inspect near_dup_pairs.png before treating flags as true duplicates.",
+  "flag_rule": "pHash Hamming <= 4 AND 64x64 thumbnail correlation >= 0.97",
+  "flagged": {
+    "val": 12,
+    "test": 17
+  }
+}

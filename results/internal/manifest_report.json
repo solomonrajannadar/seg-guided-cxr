@@ -1,0 +1,69 @@
+{
+  "root": "/kaggle/input/datasets/anasmohammedtahir/covidqu",
+  "files_seen": 85318,
+  "files_unparsed": 0,
+  "unparsed_examples": [],
+  "lung_subset": {
+    "total": 33920,
+    "by_split": {
+      "train": 21715,
+      "val": 5417,
+      "test": 6788
+    },
+    "by_class": {
+      "COVID-19": 11956,
+      "Non-COVID": 11263,
+      "Normal": 10701
+    },
+    "by_split_class": {
+      "train": {
+        "COVID-19": 7658,
+        "Non-COVID": 7208,
+        "Normal": 6849
+      },
+      "val": {
+        "COVID-19": 1903,
+        "Non-COVID": 1802,
+        "Normal": 1712
+      },
+      "test": {
+        "COVID-19": 2395,
+        "Non-COVID": 2253,
+        "Normal": 2140
+      }
+    },
+    "missing_lung_mask": 0
+  },
+  "infection_subset": {
+    "images": 5826,
+    "missing_infection_mask": 0,
+    "matched_to_lung_subset": {
+      "filename": 5826
+    },
+    "covid_by_split": {
+      "train": 1864,
+      "val": 466,
+      "test": 583
+    },
+    "images_in_different_split_than_lung_subset": 0
+  },
+  "expected_published": {
+    "lung_total": 33920,
+    "lung_split": {
+      "train": 21715,
+      "val": 5417,
+      "test": 6788
+    },
+    "lung_class": {
+      "COVID-19": 11956,
+      "Non-COVID": 11263,
+      "Normal": 10701
+    },
+    "infection_covid_split": {
+      "train": 1864,
+      "val": 466,
+      "test": 583
+    }
+  },
+  "matches_published_counts": true
+}

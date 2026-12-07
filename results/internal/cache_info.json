@@ -1,0 +1,28 @@
+{
+  "n": 33920,
+  "size": 256,
+  "source_manifest": "/kaggle/working/runs/data/manifest.csv",
+  "orig_sizes": [
+    [
+      256,
+      256,
+      33920
+    ]
+  ],
+  "lung_mask_qc": {
+    "area_mean": 0.23480581967335826,
+    "area_min": 0.0415802001953125,
+    "area_max": 0.603363037109375,
+    "n_components_counts": {
+      "2": 33703,
+      "3": 206,
+      "4": 10,
+      "5": 1
+    }
+  },
+  "infection_masks_nonempty_by_split_class": {
+    "test/COVID-19": 583,
+    "train/COVID-19": 1864,
+    "val/COVID-19": 466
+  }
+}

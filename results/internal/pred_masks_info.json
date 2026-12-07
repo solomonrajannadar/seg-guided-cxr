@@ -1,0 +1,15 @@
+{
+  "checkpoint": "/kaggle/working/runs/seg_unet/best.pt",
+  "dice_vs_gt_by_split": {
+    "test": 0.9797220079477358,
+    "train": 0.9828142341153545,
+    "val": 0.9801347432768537
+  },
+  "qc_fail_by_split": {
+    "test": 12,
+    "train": 43,
+    "val": 17
+  },
+  "qc_rule": "predicted lung area within [0.8 x 0.096, 1.2 x 0.425] (train GT 0.5-99.5th pct)",
+  "note": "Train-split masks are predicted by a U-Net trained on them; only the test Dice is unbiased."
+}
