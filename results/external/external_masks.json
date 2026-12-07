@@ -1,0 +1,12 @@
+{
+  "n": 852,
+  "area_mean": 0.2540316514565911,
+  "area_p1_p50_p99": [
+    0.13020751953125,
+    0.2503814697265625,
+    0.39568725585937503
+  ],
+  "qc_rule": "area within [0.8 x 0.096, 1.2 x 0.425] (COVID-QU-Ex train GT 0.5-99.5th pct), same rule as internal",
+  "qc_failed": 0,
+  "qu_test_gt_area_mean": 0.23372701173961058
+}

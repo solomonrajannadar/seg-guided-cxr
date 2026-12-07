@@ -1,0 +1,10 @@
+{
+  "method": "64-bit pHash, nearest COVID-QU-Ex image (all splits); 64x64 thumbnail correlation for Hamming <= 10",
+  "n_external": 852,
+  "n_reference": 33920,
+  "external_with_nearest_at_distance_le": {"0": 0, "2": 15, "4": 164, "6": 442, "8": 687, "10": 791},
+  "flag_rule": "Hamming <= 4 AND thumbnail correlation >= 0.97",
+  "flagged": 0,
+  "hamming_min": 2,
+  "hamming_median": 6.0
+}
