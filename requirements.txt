@@ -1,0 +1,11 @@
+# Versions are lower bounds; the study ran on the Kaggle GPU image (Python 3.13) in December 2026.
+torch>=2.1
+torchvision>=0.16
+timm>=0.9
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+pillow>=10.0
+matplotlib>=3.7
+pytest>=7.0
