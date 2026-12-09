@@ -1,0 +1,10 @@
+split,class_name,BIMCV-style name,Kermany (paediatric),covid_N name,other
+test,COVID-19,1615,0,780,0
+test,Non-COVID,0,721,0,1532
+test,Normal,0,547,0,1593
+train,COVID-19,5184,0,2474,0
+train,Non-COVID,0,2307,0,4901
+train,Normal,0,885,0,5964
+val,COVID-19,1279,0,624,0
+val,Non-COVID,0,577,0,1225
+val,Normal,0,132,0,1580
