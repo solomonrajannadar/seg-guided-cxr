@@ -1,0 +1,7 @@
+stat,COVID-19,Non-COVID,Normal
+img_frac_black,0.085,0.089,0.057
+img_frac_white,0.032,-0.053,-0.065
+img_mean,-0.079,-0.065,-0.071
+img_p5,-0.075,-0.109,-0.075
+img_p95,0.01,-0.053,-0.117
+img_sd,0.076,0.04,-0.031
