@@ -19,8 +19,10 @@ class CachedCXR(Dataset):
                  'pred' -> U-Net predicted lung mask (pred_lung_u8.npy, written by predict_masks)
     """
 
-    def __init__(self, cache_dir, split, mask_source="gt", with_infection=False, rows=None):
+    def __init__(self, cache_dir, split, mask_source="gt", with_infection=False, rows=None, exclude_ids=None):
         self.m = pd.read_csv(os.path.join(cache_dir, "cache_manifest.csv"))
+        if exclude_ids is not None:
+            self.m = self.m[~self.m.image_id.isin(set(exclude_ids))]
         if split is not None:
             self.m = self.m[self.m.split == split]
         if rows is not None:
@@ -92,4 +94,6 @@ def apply_input_mode(x, m, mode):
         return x * m
     if mode == "nonlung_only":
         return x * (1 - m)
+    if mode == "mask_only":                 # control: the binary lung silhouette is the only input
+        return m
     raise ValueError(mode)

@@ -61,7 +61,7 @@ def gradcams(model, x, m, y):
 
 
 @torch.no_grad()
-def curves(model, x, m, y, maps, base, amp):
+def curves(model, x, m, y, maps, base, amp, perturb_mask=False):
     """maps (B,H,W). Returns deletion and insertion probabilities of the true class, (B, len(FRACS))."""
     b, _, h, w = x.shape
     order = maps.reshape(b, -1).argsort(1, descending=True)
@@ -73,8 +73,11 @@ def curves(model, x, m, y, maps, base, amp):
         sel = (rank < int(round(f * h * w))).float()
         for mode, out in (("del", dele), ("ins", ins)):
             xi = x * (1 - sel) + base * sel if mode == "del" else base * (1 - sel) + x * sel
+            mi = m
+            if perturb_mask:          # the mask input loses the same pixels as the image (channel model)
+                mi = m * (1 - sel) if mode == "del" else m * sel
             with torch.autocast(x.device.type, enabled=amp):
-                p = F.softmax(model(xi, m).float(), 1).gather(1, y[:, None])[:, 0]
+                p = F.softmax(model(xi, mi).float(), 1).gather(1, y[:, None])[:, 0]
             out.append(p)
     return torch.stack(dele, 1).cpu().numpy(), torch.stack(ins, 1).cpu().numpy()
 
@@ -89,8 +92,11 @@ def main():
     ap.add_argument("--run", required=True)
     ap.add_argument("--bs", type=int, default=32)
     ap.add_argument("--max_images", type=int, default=0, help="debug only")
+    ap.add_argument("--baseline", default="blur", choices=["blur", "mean"])
+    ap.add_argument("--perturb_mask", action="store_true")
     a = ap.parse_args()
-    out_json = os.path.join(a.run, "faithfulness.json")
+    suffix = ("" if a.baseline == "blur" else "_" + a.baseline) + ("_pmask" if a.perturb_mask else "")
+    out_json = os.path.join(a.run, f"faithfulness{suffix}.json")
     if os.path.exists(out_json):
         print("Already done:", out_json)
         return
@@ -112,7 +118,10 @@ def main():
     for b in dl:
         x, m, y, _ = prepare_batch(b, dev, train=False)
         x = apply_input_mode(x, m, args["input_mode"])
-        base = TF.gaussian_blur(x, kernel_size=31, sigma=10.0)
+        if a.baseline == "blur":
+            base = TF.gaussian_blur(x, kernel_size=31, sigma=10.0)
+        else:                                     # per-image mean intensity
+            base = x.mean((2, 3), keepdim=True).expand_as(x)
         cam, cam_pre = gradcams(model, x, m, y)
         lung = torch.from_numpy(np.stack([np.asarray(gt_lung[ds.idx[k]]) for k in b["k"].numpy()])).to(dev).float()
         rnd = torch.rand(x.shape[0], *x.shape[-2:], generator=gen).to(dev)
@@ -121,11 +130,12 @@ def main():
             maps["cam_pre"] = cam_pre
             pre_energy += ((cam_pre * lung).flatten(1).sum(1) / (cam_pre.flatten(1).sum(1) + 1e-8)).cpu().tolist()
         for k, mp in maps.items():
-            d, i = curves(model, x, m, y, mp, base, amp)
+            d, i = curves(model, x, m, y, mp, base, amp, a.perturb_mask)
             res[k]["del"].append(d)
             res[k]["ins"].append(i)
     summ = {"fracs": FRACS, "n_test": len(ds), "target": "true class probability",
-            "perturbation": "Gaussian blur (kernel 31, sigma 10); lung mask input kept fixed"}
+            "perturbation": ("Gaussian blur (kernel 31, sigma 10)" if a.baseline == "blur" else "per-image mean value")
+                            + ("; mask input perturbed with the image" if a.perturb_mask else "; lung mask input kept fixed")}
     per = pd.DataFrame({"image_id": ds.m.image_id, "label": ds.labels})
     for k, v in res.items():
         if not v["del"]:
@@ -136,7 +146,7 @@ def main():
                    "deletion_curve": d.mean(0).tolist(), "insertion_curve": i.mean(0).tolist()}
     if pre_energy:
         summ["cam_pre_lung_energy"] = mean_ci(pre_energy)
-    per.to_csv(os.path.join(a.run, "faithfulness_per_image.csv"), index=False)
+    per.to_csv(os.path.join(a.run, f"faithfulness{suffix}_per_image.csv"), index=False)
     save_json(summ, out_json)
     print({k: (round(summ[k]["deletion_auc"]["mean"], 4), round(summ[k]["insertion_auc"]["mean"], 4))
            for k in res if k in summ})

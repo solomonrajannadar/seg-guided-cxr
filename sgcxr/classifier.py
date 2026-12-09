@@ -14,7 +14,12 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-GUIDANCE = ["none", "crop", "channel", "attention"]
+GUIDANCE = ["none", "crop", "channel", "attention",
+            # revision controls
+            "boxmask",     # zero everything outside the crop box, keep the original scale (crop without rescaling)
+            "croplung",    # crop + rescale as 'crop', then zero non-lung pixels inside the box
+            "attnfix0", "attnfix25", "attnfix75"]   # attention with b fixed at 0, 0.25, 0.75 (not learned)
+FIXED_B = {"attnfix0": 0.0, "attnfix25": 0.25, "attnfix75": 0.75}
 IMAGENET_MEAN = (0.485, 0.456, 0.406)
 IMAGENET_STD = (0.229, 0.224, 0.225)
 
@@ -46,6 +51,20 @@ def mask_bbox_theta(m, margin=0.05, min_frac=0.01):
     return theta
 
 
+def box_mask(m, margin=0.05, min_frac=0.01):
+    """1 inside each mask's bounding box (+margin, same box as mask_bbox_theta), 0 outside."""
+    b, _, h, w = m.shape
+    th = mask_bbox_theta(m, margin, min_frac)
+    x0 = ((th[:, 0, 2] - th[:, 0, 0] + 1) / 2 * w).floor().long()
+    x1 = ((th[:, 0, 2] + th[:, 0, 0] + 1) / 2 * w).ceil().long()
+    y0 = ((th[:, 1, 2] - th[:, 1, 1] + 1) / 2 * h).floor().long()
+    y1 = ((th[:, 1, 2] + th[:, 1, 1] + 1) / 2 * h).ceil().long()
+    ys = torch.arange(h, device=m.device)[None, :, None]
+    xs = torch.arange(w, device=m.device)[None, None, :]
+    box = (ys >= y0[:, None, None]) & (ys < y1[:, None, None]) & (xs >= x0[:, None, None]) & (xs < x1[:, None, None])
+    return box[:, None].float()
+
+
 def uncrop(cam, theta, out_hw):
     """Map maps computed in crop space back to the original image frame."""
     inv = torch.zeros_like(theta)
@@ -75,6 +94,7 @@ class GuidedClassifier(nn.Module):
         self.prefix_tokens = getattr(self.backbone, "num_prefix_tokens", 0)
         if guidance == "attention":
             self.att_logit = nn.Parameter(torch.zeros(1))   # b = sigmoid(0) = 0.5 at start
+        self.fixed_b = FIXED_B.get(guidance)
         self.drop = nn.Dropout(drop)
         self.head = nn.Linear(self.nf, num_classes)
         self.register_buffer("mean", torch.tensor(IMAGENET_MEAN).view(1, 3, 1, 1))
@@ -85,7 +105,9 @@ class GuidedClassifier(nn.Module):
 
     @property
     def attention_b(self):
-        return torch.sigmoid(self.att_logit).item() if self.guidance == "attention" else None
+        if self.guidance == "attention":
+            return torch.sigmoid(self.att_logit).item()
+        return self.fixed_b
 
     def _to_map(self, f):
         if f.ndim == 4:
@@ -102,12 +124,16 @@ class GuidedClassifier(nn.Module):
     def forward(self, x, m, keep_feat=False):
         """x: (B,1,H,W) in [0,1]; m: (B,1,H,W) lung mask {0,1}."""
         self.last_theta = None
-        if self.guidance == "crop":
+        if self.guidance == "boxmask":
+            x = x * box_mask(m)
+        if self.guidance in ("crop", "croplung"):
             theta = mask_bbox_theta(m)
             self.last_theta = theta
             grid = F.affine_grid(theta, x.shape, align_corners=False)
             x = F.grid_sample(x, grid, mode="bilinear", padding_mode="zeros", align_corners=False)
             m = (F.grid_sample(m, grid, mode="bilinear", align_corners=False) > 0.5).float()
+            if self.guidance == "croplung":
+                x = x * m
         if self.input_size and x.shape[-1] != self.input_size:
             x = F.interpolate(x, size=(self.input_size,) * 2, mode="bilinear", align_corners=False)
             m = F.interpolate(m, size=(self.input_size,) * 2, mode="nearest")
@@ -118,9 +144,9 @@ class GuidedClassifier(nn.Module):
         if keep_feat:                                     # features before any mask re-weighting
             f.retain_grad()
             self.feat_pre = f
-        if self.guidance == "attention":
+        if self.guidance == "attention" or self.fixed_b is not None:
             md = F.adaptive_avg_pool2d(m, f.shape[-2:])
-            b = torch.sigmoid(self.att_logit)
+            b = torch.sigmoid(self.att_logit) if self.guidance == "attention" else self.fixed_b
             f = f * (b + (1 - b) * md)
         if keep_feat:
             if f is not self.feat_pre:

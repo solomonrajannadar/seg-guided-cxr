@@ -63,7 +63,7 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--backbone", default="efficientnet_b0")
     ap.add_argument("--guidance", default="none", choices=GUIDANCE)
-    ap.add_argument("--input_mode", default="full", choices=["full", "lung_only", "nonlung_only"])
+    ap.add_argument("--input_mode", default="full", choices=["full", "lung_only", "nonlung_only", "mask_only"])
     ap.add_argument("--mask_source", default="pred", choices=["pred", "gt"])
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--epochs", type=int, default=20)
@@ -75,6 +75,11 @@ def main():
     ap.add_argument("--workers", type=int, default=2)
     ap.add_argument("--no_pretrained", action="store_true")
     ap.add_argument("--max_steps", type=int, default=0, help="debug only")
+    ap.add_argument("--exclude_ids", default="", help="file with image_ids removed from TRAIN and VAL (test keeps all)")
+    ap.add_argument("--schedule", default="onecycle", choices=["onecycle", "cosine"])
+    ap.add_argument("--avg_last", type=int, default=0,
+                    help="if >0: train all epochs (no early stopping) and use the average of the last k epochs' weights")
+    ap.add_argument("--tag", default="", help="free label stored in metrics.json (e.g. noped, cos)")
     a = ap.parse_args()
 
     os.makedirs(a.out, exist_ok=True)
@@ -84,8 +89,9 @@ def main():
     set_seed(a.seed)
     dev = get_device()
     amp = dev.type == "cuda"
-    tr = CachedCXR(a.cache, "train", a.mask_source)
-    va = CachedCXR(a.cache, "val", a.mask_source)
+    excl = [l.strip() for l in open(a.exclude_ids)] if a.exclude_ids else None
+    tr = CachedCXR(a.cache, "train", a.mask_source, exclude_ids=excl)
+    va = CachedCXR(a.cache, "val", a.mask_source, exclude_ids=excl)
     te = CachedCXR(a.cache, "test", a.mask_source)
     g = torch.Generator().manual_seed(a.seed)
     dl_tr = DataLoader(tr, a.bs, shuffle=True, num_workers=a.workers, drop_last=True, generator=g, pin_memory=amp)
@@ -95,7 +101,13 @@ def main():
     model = GuidedClassifier(a.backbone, a.guidance, len(CLASSES), pretrained=not a.no_pretrained).to(dev)
     opt = torch.optim.AdamW(model.parameters(), lr=a.lr, weight_decay=a.wd)
     steps_per_ep = a.max_steps or len(dl_tr)
-    sched = torch.optim.lr_scheduler.OneCycleLR(opt, a.lr, total_steps=a.epochs * steps_per_ep, pct_start=0.1)
+    if a.schedule == "onecycle":
+        sched = torch.optim.lr_scheduler.OneCycleLR(opt, a.lr, total_steps=a.epochs * steps_per_ep, pct_start=0.1)
+    else:   # linear warm-up for 1 epoch, then cosine decay to 0 over the remaining epochs
+        warm = steps_per_ep
+        sched = torch.optim.lr_scheduler.LambdaLR(opt, lambda t: min(1.0, (t + 1) / warm) if t < warm else
+                                                  0.5 * (1 + np.cos(np.pi * (t - warm) / max(1, a.epochs * steps_per_ep - warm))))
+    avg_state, n_avg = None, 0
     scaler = torch.amp.GradScaler(enabled=amp)
     crit = torch.nn.CrossEntropyLoss(label_smoothing=a.label_smoothing)
 
@@ -125,6 +137,16 @@ def main():
         hist.append(row)
         print({k: (round(v, 4) if isinstance(v, float) else v) for k, v in row.items()}, flush=True)
         pd.DataFrame(hist).to_csv(os.path.join(a.out, "history.csv"), index=False)
+        if a.avg_last and ep >= a.epochs - a.avg_last:      # running average of the last k epochs' weights
+            sd = {k: v.detach().float().clone() for k, v in model.state_dict().items()}
+            if avg_state is None:
+                avg_state, n_avg = sd, 1
+            else:
+                n_avg += 1
+                for k in avg_state:
+                    avg_state[k] += (sd[k] - avg_state[k]) / n_avg
+        if a.avg_last:
+            continue                                         # fixed length: no checkpoint selection, no early stop
         if mv["macro_f1"] > best:
             best, bad = mv["macro_f1"], 0
             torch.save({"model": model.state_dict(), "epoch": ep + 1, "args": vars(a)},
@@ -135,6 +157,10 @@ def main():
                 print(f"Early stop at epoch {ep + 1}")
                 break
 
+    if a.avg_last:
+        ref = model.state_dict()
+        model.load_state_dict({k: avg_state[k].to(ref[k].dtype) for k in ref})
+        torch.save({"model": model.state_dict(), "epoch": a.epochs, "args": vars(a)}, os.path.join(a.out, "best.pt"))
     ck = torch.load(os.path.join(a.out, "best.pt"), map_location=dev)
     model.load_state_dict(ck["model"])
     pv = run_inference(model, dl_va, dev, amp, a.input_mode)
@@ -143,7 +169,7 @@ def main():
     infer_ms = (time.time() - t1) / len(te) * 1000
     save_preds(va, pv, os.path.join(a.out, "val_preds.csv"))
     save_preds(te, pt, os.path.join(a.out, "test_preds.csv"))
-    res = {"config": {k: getattr(a, k) for k in ["backbone", "guidance", "input_mode", "mask_source", "seed"]},
+    res = {"config": {k: getattr(a, k) for k in ["backbone", "guidance", "input_mode", "mask_source", "seed", "tag", "schedule", "avg_last"]},
            "selected_epoch": ck["epoch"], "epochs_run": len(hist),
            "val": summarize(va, pv), "test": summarize(te, pt),
            "attention_b_final": model.attention_b,
