@@ -1,0 +1,9 @@
+{
+  "n": 500,
+  "median_ms": 3.9634204999856593,
+  "mean_ms": 4.954778920005992,
+  "p95_ms": 8.181428850036808,
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "threads": 1,
+  "mask_size": "256x256"
+}
