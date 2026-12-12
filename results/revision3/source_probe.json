@@ -1,0 +1,5 @@
+{"C": 0.001, "val_accuracy": 0.9833333333333333, "val_n": 600, "train_n_by_source": {"BIMCV": 600, "NIH": 600, "Kermany": 600},
+ "val_confusion": {"BIMCV": {"BIMCV": 195, "Kermany": 0, "NIH": 5}, "Kermany": {"BIMCV": 0, "Kermany": 200, "NIH": 0}, "NIH": {"BIMCV": 5, "Kermany": 0, "NIH": 195}},
+ "covidgr_share_by_class": {"0": {"BIMCV": 0.9647887323943662, "NIH": 0.035211267605633804}, "1": {"BIMCV": 0.971830985915493, "NIH": 0.028169014084507043}},
+ "covidgr_mean_prob_by_class": {"0": {"p_BIMCV": 0.7139452540943118, "p_Kermany": 0.03204059802372618, "p_NIH": 0.254014147881962}, "1": {"p_BIMCV": 0.8130361684486053, "p_Kermany": 0.02271168387395651, "p_NIH": 0.16425214767743854}},
+ "covidgr_n_by_class": {"1": 426, "0": 426}, "source": "Kaggle notebooke074e25639 v1, session 381342213"}

@@ -1,0 +1,9 @@
+{
+ "text": "The trained weights of all 93 classifiers and of the U-Net, with their per-image validation and test predictions on COVID-QU-Ex and a SHA-256 manifest, are public at https://www.kaggle.com/datasets/solomonrajan/seg-guided-cxr-models-and-covid-qu-ex-predictions under CC BY-SA 4.0. ",
+ "url": "https://www.kaggle.com/datasets/solomonrajan/seg-guided-cxr-models-and-covid-qu-ex-predictions",
+ "licence": "CC BY-SA 4.0",
+ "n_classifier_runs": 93,
+ "files": 469,
+ "size_gb": 3.16,
+ "source_session": 381188669
+}

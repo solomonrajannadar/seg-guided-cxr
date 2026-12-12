@@ -1,0 +1,8 @@
+{
+ "n": 6788,
+ "crop_box_border_reference_mean": 0.1446022242307663,
+ "sd": 0.07614736258983612,
+ "uniform_image_border_reference": 0.364990234375,
+ "definition": "map uniform inside GT lung box (+5 %), zero outside; share in outer 10 % frame",
+ "source": "Kaggle notebooka539c75c79 v1 log line 74 (border_ref task, sgcxr/review3.py)"
+}
