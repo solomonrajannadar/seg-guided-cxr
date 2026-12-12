@@ -1,0 +1,2401 @@
+image_id,split,source,class_name
+train/COVID-19/sub-S11307_ses-E21578_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11841_ses-E22602_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11180_ses-E23515_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10223_ses-E19139_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10900_ses-E20680_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10417_ses-E18071_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S09811_ses-E22629_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10101_ses-E23507_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10920_ses-E19028_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11812_ses-E23473_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11663_ses-E21727_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10440_ses-E18121_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09815_ses-E21401_run-2_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10147_ses-E21202_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10206_ses-E17639_run-2_bp-chest_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10786_ses-E22046_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11515_ses-E26008_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11441_ses-E26421_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10070_ses-E19393_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09801_ses-E20923_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10357_ses-E21715_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10172_ses-E23532_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10316_ses-E17862_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11450_ses-E25137_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10508_ses-E19489_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11691_ses-E24221_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10396_ses-E19870_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09920_ses-E24540_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11363_ses-E23405_acq-1_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11148_ses-E19970_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11371_ses-E24330_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11809_ses-E23920_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10245_ses-E17722_run-2_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10536_ses-E25054_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10387_ses-E19107_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10481_ses-E27125_run-2_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11290_ses-E21636_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11133_ses-E22539_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11861_ses-E22770_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10011_ses-E17215_run-1_bp-chest_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11035_ses-E20157_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10762_ses-E20171_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11062_ses-E24839_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11612_ses-E23270_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S09979_ses-E23599_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11251_ses-E26227_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S09803_ses-E18594_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11400_ses-E23978_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11178_ses-E22121_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10942_ses-E21650_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10075_ses-E17340_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10340_ses-E21157_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10858_ses-E22144_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10503_ses-E23402_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10182_ses-E25354_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10768_ses-E19199_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10891_ses-E27066_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09840_ses-E18544_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10894_ses-E23113_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10555_ses-E21986_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11024_ses-E23957_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10983_ses-E26333_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09767_ses-E18235_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10648_ses-E26128_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10762_ses-E22756_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09967_ses-E18011_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10409_ses-E18280_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10125_ses-E17448_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11213_ses-E19916_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11010_ses-E19279_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S09860_ses-E16915_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10871_ses-E20162_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10785_ses-E20222_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11011_ses-E19752_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10411_ses-E24249_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11186_ses-E24821_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10484_ses-E18191_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10780_ses-E21851_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10456_ses-E25168_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10090_ses-E17373_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10727_ses-E18606_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09768_ses-E18658_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11079_ses-E24694_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11618_ses-E21509_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10275_ses-E24394_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10261_ses-E18182_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10309_ses-E26392_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10695_ses-E25938_acq-1_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11214_ses-E20550_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10502_ses-E22384_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11498_ses-E24567_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10499_ses-E18207_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11290_ses-E20167_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11174_ses-E25475_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10510_ses-E18222_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09853_ses-E16903_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10444_ses-E18129_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11408_ses-E20614_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10064_ses-E22119_acq-1_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11374_ses-E26245_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10941_ses-E21127_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10571_ses-E18326_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10309_ses-E19284_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10520_ses-E22405_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11611_ses-E21470_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11154_ses-E20669_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11439_ses-E25627_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10304_ses-E25599_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11462_ses-E24855_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11620_ses-E21512_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10319_ses-E19928_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10556_ses-E25656_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11081_ses-E19426_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10362_ses-E20963_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10759_ses-E18674_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09955_ses-E17098_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09789_ses-E18888_run-2_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11325_ses-E20294_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10555_ses-E22107_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11142_ses-E19980_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10961_ses-E19165_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10756_ses-E19535_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10369_ses-E26246_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09886_ses-E16967_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10502_ses-E19475_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10464_ses-E22599_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10107_ses-E24674_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10659_ses-E19847_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10735_ses-E18622_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11726_ses-E22059_run-2_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11082_ses-E19428_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11367_ses-E25014_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10777_ses-E23307_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11248_ses-E23364_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10341_ses-E17907_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10623_ses-E25186_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10005_ses-E19020_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10405_ses-E20244_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11843_ses-E22627_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11407_ses-E25362_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10144_ses-E17526_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11137_ses-E26039_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10156_ses-E17551_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11854_ses-E25984_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11533_ses-E21139_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11540_ses-E25228_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10950_ses-E22788_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11401_ses-E25122_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11093_ses-E19454_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11448_ses-E26449_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11364_ses-E20457_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10074_ses-E17336_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10794_ses-E26346_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11123_ses-E19574_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10560_ses-E19784_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S09762_ses-E23423_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11020_ses-E19300_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10473_ses-E21387_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10553_ses-E26253_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10107_ses-E17410_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S09970_ses-E17120_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10439_ses-E25477_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11808_ses-E22451_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10932_ses-E22112_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09881_ses-E16959_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11783_ses-E22319_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10969_ses-E19192_acq-1_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10970_ses-E19194_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11198_ses-E27068_acq-1_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11132_ses-E20602_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11041_ses-E21077_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10196_ses-E24968_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10659_ses-E21846_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10434_ses-E18108_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11169_ses-E21198_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11066_ses-E19392_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10905_ses-E26164_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09831_ses-E24347_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10014_ses-E17220_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11278_ses-E21059_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10785_ses-E21917_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10507_ses-E20987_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11404_ses-E20594_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11045_ses-E19358_acq-2_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11522_ses-E21087_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10410_ses-E21069_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09957_ses-E17101_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10005_ses-E17203_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10605_ses-E25733_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11186_ses-E25708_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11341_ses-E26928_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10928_ses-E20543_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11775_ses-E22266_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11430_ses-E26867_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10957_ses-E19147_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11455_ses-E21649_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11167_ses-E21398_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11123_ses-E25643_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11017_ses-E22459_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10716_ses-E18579_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10059_ses-E21442_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10373_ses-E20504_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09832_ses-E25932_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11364_ses-E23866_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11426_ses-E20673_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10464_ses-E18159_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11655_ses-E21685_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10017_ses-E17225_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11385_ses-E25474_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10071_ses-E19998_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09928_ses-E18647_acq-1_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10362_ses-E21201_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10938_ses-E26587_acq-1_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10106_ses-E20760_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10584_ses-E23994_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10459_ses-E20940_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11534_ses-E21143_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10656_ses-E26318_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10271_ses-E20978_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11683_ses-E21834_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11541_ses-E25523_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11604_ses-E21440_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11402_ses-E26010_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10582_ses-E22935_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10118_ses-E20010_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09974_ses-E19369_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11201_ses-E25859_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10909_ses-E23146_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11059_ses-E19378_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10559_ses-E25325_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10786_ses-E22651_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10745_ses-E26339_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10976_ses-E20186_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10918_ses-E19023_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10956_ses-E19145_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10265_ses-E22054_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10649_ses-E18452_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10406_ses-E18048_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10847_ses-E26533_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11052_ses-E21101_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11064_ses-E25381_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10194_ses-E17612_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10610_ses-E18389_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11707_ses-E21950_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11212_ses-E23478_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11364_ses-E25575_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11807_ses-E22424_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09908_ses-E17007_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10488_ses-E25550_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10389_ses-E26474_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10010_ses-E17213_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11333_ses-E22708_acq-1_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10162_ses-E17562_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10561_ses-E18311_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09796_ses-E18054_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10640_ses-E25400_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10833_ses-E19572_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11029_ses-E19327_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10264_ses-E24897_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09928_ses-E17296_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10514_ses-E19521_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09808_ses-E16814_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S09995_ses-E19431_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11001_ses-E19260_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10698_ses-E19553_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10366_ses-E17968_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10692_ses-E18814_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10174_ses-E21629_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11241_ses-E26913_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11231_ses-E19972_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11064_ses-E23619_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10579_ses-E23538_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10910_ses-E22663_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10108_ses-E24676_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10393_ses-E24898_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10124_ses-E20327_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10553_ses-E18297_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11149_ses-E19653_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10742_ses-E25571_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11458_ses-E20804_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09820_ses-E22414_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11038_ses-E22518_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11190_ses-E20181_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10212_ses-E19351_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10032_ses-E25750_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10524_ses-E18252_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11343_ses-E20366_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S09981_ses-E27017_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10241_ses-E19897_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10342_ses-E18621_acq-2_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11269_ses-E20095_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11292_ses-E20172_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10665_ses-E18472_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S09834_ses-E21237_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10413_ses-E18873_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10300_ses-E18248_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10621_ses-E25389_acq-1_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09808_ses-E18449_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10216_ses-E22530_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10196_ses-E26224_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10217_ses-E19621_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09809_ses-E16815_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10599_ses-E24032_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11551_ses-E21213_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11061_ses-E21100_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10488_ses-E18195_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11667_ses-E21962_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11842_ses-E26314_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11571_ses-E23091_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10322_ses-E19616_run-2_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11086_ses-E21170_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10678_ses-E18495_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11056_ses-E21325_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10511_ses-E25587_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09885_ses-E26676_acq-1_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10306_ses-E17839_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10951_ses-E19131_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10621_ses-E21130_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10380_ses-E25120_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11350_ses-E20409_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09780_ses-E24405_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11100_ses-E19473_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11138_ses-E23557_acq-1_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11507_ses-E26708_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11856_ses-E25342_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11548_ses-E22667_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10923_ses-E22433_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11543_ses-E21187_acq-1_run-1_bp-chest_vp-ll_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S09774_ses-E23919_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11208_ses-E26389_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10372_ses-E17975_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10420_ses-E21113_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11863_ses-E22775_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10531_ses-E18262_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11025_ses-E21274_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11125_ses-E21050_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10955_ses-E26131_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10630_ses-E18421_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10517_ses-E18237_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11798_ses-E22385_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10588_ses-E18356_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11216_ses-E25987_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11096_ses-E19458_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11182_ses-E21784_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10118_ses-E25207_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11604_ses-E23926_acq-1_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10141_ses-E25770_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11053_ses-E25372_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S09892_ses-E16977_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11529_ses-E21110_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11503_ses-E26350_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10962_ses-E22853_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09918_ses-E22984_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10903_ses-E19445_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11152_ses-E24074_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10753_ses-E19524_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S09806_ses-E16808_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10475_ses-E18179_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09905_ses-E17993_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11026_ses-E24420_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10552_ses-E18296_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10810_ses-E19735_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10692_ses-E22243_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10545_ses-E25084_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10927_ses-E19053_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11846_ses-E25413_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09817_ses-E22215_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10300_ses-E21571_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10652_ses-E26137_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11567_ses-E23968_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11514_ses-E21055_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10576_ses-E20574_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10567_ses-E18322_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09768_ses-E20084_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11214_ses-E25080_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11487_ses-E20917_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10479_ses-E23377_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11737_ses-E22092_acq-1_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10158_ses-E20465_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11614_ses-E23310_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11838_ses-E26077_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10600_ses-E19974_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11428_ses-E22616_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10872_ses-E18915_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11237_ses-E24263_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10945_ses-E19111_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11524_ses-E21092_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10471_ses-E18171_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10502_ses-E25574_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10263_ses-E17758_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10975_ses-E20377_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10741_ses-E23138_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10644_ses-E26296_acq-1_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10565_ses-E18319_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10490_ses-E20440_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10432_ses-E19479_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11390_ses-E20520_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10189_ses-E24982_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10547_ses-E18290_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10773_ses-E22976_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09849_ses-E16897_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11323_ses-E21708_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11671_ses-E26840_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10969_ses-E24165_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10703_ses-E25644_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11276_ses-E25981_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10533_ses-E18265_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11603_ses-E22477_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11391_ses-E20523_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10189_ses-E19673_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10091_ses-E17374_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10640_ses-E24273_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11295_ses-E20177_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10799_ses-E26634_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10610_ses-E24034_acq-1_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10277_ses-E18857_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10395_ses-E19720_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10576_ses-E25121_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11343_ses-E21887_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11011_ses-E23459_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10603_ses-E18380_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10480_ses-E24140_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10968_ses-E19182_acq-1_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10520_ses-E26572_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10495_ses-E25856_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10383_ses-E26066_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11771_ses-E22254_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10012_ses-E25442_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10707_ses-E25988_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11153_ses-E20672_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11457_ses-E20803_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09784_ses-E16771_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11613_ses-E26081_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11035_ses-E19338_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10522_ses-E25601_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11831_ses-E23558_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11270_ses-E23053_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11528_ses-E21318_acq-1_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09903_ses-E17002_acq-1_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10798_ses-E18766_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10525_ses-E18253_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11242_ses-E24517_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11053_ses-E19372_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11266_ses-E20081_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10981_ses-E26754_acq-1_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10375_ses-E17978_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10545_ses-E18828_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10698_ses-E19292_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11104_ses-E19496_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10812_ses-E18797_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10938_ses-E19098_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10409_ses-E18053_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10403_ses-E18041_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10763_ses-E18691_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S09879_ses-E22363_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10411_ses-E21054_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10466_ses-E18163_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11454_ses-E20789_acq-1_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10311_ses-E19301_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11731_ses-E22873_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10670_ses-E18480_acq-1_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10313_ses-E17854_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10254_ses-E19669_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10556_ses-E21600_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10514_ses-E20076_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10901_ses-E18976_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10061_ses-E17311_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10541_ses-E25940_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09820_ses-E25884_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11485_ses-E23281_acq-2_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10328_ses-E17885_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11060_ses-E19379_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10593_ses-E26462_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10109_ses-E23297_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10534_ses-E25941_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11755_ses-E22326_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11128_ses-E22736_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09945_ses-E17417_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10439_ses-E24886_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10309_ses-E24617_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11286_ses-E22291_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10539_ses-E25632_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11442_ses-E26578_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09849_ses-E19917_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11082_ses-E22614_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10256_ses-E17744_run-1_bp-chest_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09760_ses-E18240_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09956_ses-E25194_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09966_ses-E17624_run-2_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10132_ses-E17485_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11648_ses-E22022_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09871_ses-E25198_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11230_ses-E21339_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10659_ses-E19687_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10242_ses-E25074_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11157_ses-E19681_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10679_ses-E21394_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10545_ses-E22468_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11658_ses-E22183_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11384_ses-E20503_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10252_ses-E17740_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10127_ses-E17461_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10059_ses-E26176_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11612_ses-E21480_acq-1_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11372_ses-E20471_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10115_ses-E17421_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10506_ses-E24564_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10019_ses-E17230_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10628_ses-E19660_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10411_ses-E19782_run-1_bp-chest_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11243_ses-E20021_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11257_ses-E20049_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10573_ses-E21288_acq-1_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10494_ses-E18200_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10733_ses-E24941_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10645_ses-E22611_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10584_ses-E19798_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10189_ses-E23622_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10596_ses-E24668_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S09793_ses-E16784_acq-1_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10405_ses-E19290_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11106_ses-E19501_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10421_ses-E20922_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10530_ses-E23468_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11511_ses-E21039_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10692_ses-E18525_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10973_ses-E19197_acq-1_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10083_ses-E23894_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10439_ses-E23352_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10099_ses-E23952_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09892_ses-E25043_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11493_ses-E25834_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10282_ses-E20388_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11773_ses-E22260_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10540_ses-E23220_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10545_ses-E25471_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09859_ses-E20380_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10387_ses-E23296_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10675_ses-E18490_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11864_ses-E26088_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11188_ses-E19812_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10373_ses-E18245_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09768_ses-E23700_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10574_ses-E25316_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11174_ses-E24227_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10677_ses-E25572_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11680_ses-E21818_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10404_ses-E22241_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11038_ses-E19343_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S09909_ses-E25133_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10324_ses-E19367_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11866_ses-E22798_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11586_ses-E21378_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10174_ses-E19353_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10771_ses-E18928_acq-1_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11728_ses-E22066_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10474_ses-E22836_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11048_ses-E19364_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S09818_ses-E24333_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10638_ses-E18437_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10307_ses-E20242_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11171_ses-E24210_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10491_ses-E25013_acq-1_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10718_ses-E24679_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10410_ses-E18846_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10903_ses-E18982_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10679_ses-E27078_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11062_ses-E19811_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11336_ses-E20355_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10573_ses-E18328_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10846_ses-E21762_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11111_ses-E19519_acq-1_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11188_ses-E25752_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S09795_ses-E18347_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10309_ses-E23918_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11653_ses-E21678_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11096_ses-E24737_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11001_ses-E24591_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11163_ses-E19700_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10636_ses-E20667_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11287_ses-E20767_acq-2_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10569_ses-E25682_acq-1_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11084_ses-E20687_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10709_ses-E24432_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10546_ses-E21035_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11051_ses-E25518_acq-1_run-1_bp-chest_vp-ll_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10080_ses-E17351_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11472_ses-E20843_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11109_ses-E26695_run-1_bp-chest_vp-pa_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10066_ses-E17318_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11060_ses-E25506_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S11450_ses-E24002_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11115_ses-E19541_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S10674_ses-E19868_run-1_bp-chest_vp-ap_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S09952_ses-E21499_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11679_ses-E21813_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10217_ses-E17662_run-1_bp-chest_vp-pa_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S11335_ses-E20354_run-1_bp-chest_cr,train,BIMCV,COVID-19
+train/COVID-19/sub-S09815_ses-E16963_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/COVID-19/sub-S10733_ses-E23315_run-1_bp-chest_vp-ap_dx,train,BIMCV,COVID-19
+train/Normal/Normal (1563),train,NIH,Normal
+train/Non-COVID/non_COVID (887),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (6601),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (8125),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7636),train,NIH,Non-COVID
+train/Normal/Normal (5102),train,NIH,Normal
+train/Normal/Normal (4511),train,NIH,Normal
+train/Non-COVID/non_COVID (2220),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7427),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (3047),train,NIH,Non-COVID
+train/Normal/Normal (4314),train,NIH,Normal
+train/Non-COVID/non_COVID (6940),train,NIH,Non-COVID
+train/Normal/Normal (1576),train,NIH,Normal
+train/Normal/Normal (3247),train,NIH,Normal
+train/Normal/Normal (2887),train,NIH,Normal
+train/Normal/Normal (10999),train,NIH,Normal
+train/Normal/Normal (2087),train,NIH,Normal
+train/Non-COVID/non_COVID (1756),train,NIH,Non-COVID
+train/Normal/Normal (2600),train,NIH,Normal
+train/Normal/Normal (3122),train,NIH,Normal
+train/Non-COVID/non_COVID (2939),train,NIH,Non-COVID
+train/Normal/Normal (10761),train,NIH,Normal
+train/Normal/Normal (5898),train,NIH,Normal
+train/Normal/Normal (6329),train,NIH,Normal
+train/Normal/Normal (10954),train,NIH,Normal
+train/Normal/Normal (3170),train,NIH,Normal
+train/Non-COVID/non_COVID (6266),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2503),train,NIH,Non-COVID
+train/Normal/Normal (6475),train,NIH,Normal
+train/Normal/Normal (3071),train,NIH,Normal
+train/Normal/Normal (10324),train,NIH,Normal
+train/Normal/Normal (4945),train,NIH,Normal
+train/Non-COVID/non_COVID (2993),train,NIH,Non-COVID
+train/Normal/Normal (2515),train,NIH,Normal
+train/Non-COVID/non_COVID (2964),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1126),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (778),train,NIH,Non-COVID
+train/Normal/Normal (1566),train,NIH,Normal
+train/Non-COVID/non_COVID (3003),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (6223),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (3122),train,NIH,Non-COVID
+train/Normal/Normal (4376),train,NIH,Normal
+train/Normal/Normal (6030),train,NIH,Normal
+train/Normal/Normal (5748),train,NIH,Normal
+train/Normal/Normal (1731),train,NIH,Normal
+train/Normal/Normal (4621),train,NIH,Normal
+train/Normal/Normal (1749),train,NIH,Normal
+train/Normal/Normal (1855),train,NIH,Normal
+train/Non-COVID/non_COVID (6973),train,NIH,Non-COVID
+train/Normal/Normal (4473),train,NIH,Normal
+train/Non-COVID/non_COVID (992),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1241),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (947),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (3216),train,NIH,Non-COVID
+train/Normal/Normal (3092),train,NIH,Normal
+train/Normal/Normal (5997),train,NIH,Normal
+train/Non-COVID/non_COVID (6713),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7472),train,NIH,Non-COVID
+train/Normal/Normal (4609),train,NIH,Normal
+train/Non-COVID/non_COVID (2984),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1406),train,NIH,Non-COVID
+train/Normal/Normal (3745),train,NIH,Normal
+train/Non-COVID/non_COVID (7322),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (6979),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1534),train,NIH,Non-COVID
+train/Normal/Normal (4520),train,NIH,Normal
+train/Normal/Normal (2099),train,NIH,Normal
+train/Normal/Normal (6142),train,NIH,Normal
+train/Non-COVID/non_COVID (6936),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (3156),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1059),train,NIH,Non-COVID
+train/Normal/Normal (3668),train,NIH,Normal
+train/Non-COVID/non_COVID (2335),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7845),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1991),train,NIH,Non-COVID
+train/Normal/Normal (10473),train,NIH,Normal
+train/Non-COVID/non_COVID (733),train,NIH,Non-COVID
+train/Normal/Normal (10632),train,NIH,Normal
+train/Non-COVID/non_COVID (2339),train,NIH,Non-COVID
+train/Normal/Normal (2724),train,NIH,Normal
+train/Normal/Normal (4197),train,NIH,Normal
+train/Non-COVID/non_COVID (2404),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7731),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1901),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7632),train,NIH,Non-COVID
+train/Normal/Normal (5285),train,NIH,Normal
+train/Normal/Normal (4214),train,NIH,Normal
+train/Non-COVID/non_COVID (2654),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2386),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1316),train,NIH,Non-COVID
+train/Normal/Normal (6296),train,NIH,Normal
+train/Normal/Normal (4677),train,NIH,Normal
+train/Normal/Normal (2573),train,NIH,Normal
+train/Non-COVID/non_COVID (2413),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2037),train,NIH,Non-COVID
+train/Normal/Normal (4012),train,NIH,Normal
+train/Normal/Normal (3345),train,NIH,Normal
+train/Non-COVID/non_COVID (703),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7593),train,NIH,Non-COVID
+train/Normal/Normal (2282),train,NIH,Normal
+train/Normal/Normal (2041),train,NIH,Normal
+train/Normal/Normal (5712),train,NIH,Normal
+train/Normal/Normal (3528),train,NIH,Normal
+train/Non-COVID/non_COVID (1053),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (3104),train,NIH,Non-COVID
+train/Normal/Normal (5717),train,NIH,Normal
+train/Normal/Normal (5123),train,NIH,Normal
+train/Normal/Normal (4953),train,NIH,Normal
+train/Non-COVID/non_COVID (2017),train,NIH,Non-COVID
+train/Normal/Normal (4545),train,NIH,Normal
+train/Non-COVID/non_COVID (6899),train,NIH,Non-COVID
+train/Normal/Normal (3206),train,NIH,Normal
+train/Non-COVID/non_COVID (6310),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7256),train,NIH,Non-COVID
+train/Normal/Normal (1520),train,NIH,Normal
+train/Normal/Normal (5736),train,NIH,Normal
+train/Non-COVID/non_COVID (7640),train,NIH,Non-COVID
+train/Normal/Normal (6321),train,NIH,Normal
+train/Normal/Normal (1912),train,NIH,Normal
+train/Non-COVID/non_COVID (2024),train,NIH,Non-COVID
+train/Normal/Normal (2308),train,NIH,Normal
+train/Normal/Normal (3304),train,NIH,Normal
+train/Non-COVID/non_COVID (783),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (6180),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1997),train,NIH,Non-COVID
+train/Normal/Normal (1478),train,NIH,Normal
+train/Non-COVID/non_COVID (1264),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1117),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7941),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7847),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2395),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1112),train,NIH,Non-COVID
+train/Normal/Normal (5703),train,NIH,Normal
+train/Non-COVID/non_COVID (2771),train,NIH,Non-COVID
+train/Normal/Normal (4238),train,NIH,Normal
+train/Non-COVID/non_COVID (1873),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1549),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2824),train,NIH,Non-COVID
+train/Normal/Normal (6380),train,NIH,Normal
+train/Normal/Normal (1852),train,NIH,Normal
+train/Non-COVID/non_COVID (7709),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7601),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (864),train,NIH,Non-COVID
+train/Normal/Normal (4517),train,NIH,Normal
+train/Normal/Normal (3222),train,NIH,Normal
+train/Normal/Normal (2364),train,NIH,Normal
+train/Normal/Normal (10334),train,NIH,Normal
+train/Non-COVID/non_COVID (6502),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1104),train,NIH,Non-COVID
+train/Normal/Normal (5082),train,NIH,Normal
+train/Normal/Normal (10467),train,NIH,Normal
+train/Non-COVID/non_COVID (1765),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7197),train,NIH,Non-COVID
+train/Normal/Normal (6541),train,NIH,Normal
+train/Non-COVID/non_COVID (7863),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2491),train,NIH,Non-COVID
+train/Normal/Normal (5311),train,NIH,Normal
+train/Non-COVID/non_COVID (2643),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (6674),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1183),train,NIH,Non-COVID
+train/Normal/Normal (2374),train,NIH,Normal
+train/Normal/Normal (6493),train,NIH,Normal
+train/Normal/Normal (3083),train,NIH,Normal
+train/Normal/Normal (1897),train,NIH,Normal
+train/Normal/Normal (6309),train,NIH,Normal
+train/Non-COVID/non_COVID (956),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (459),train,NIH,Non-COVID
+train/Normal/Normal (3293),train,NIH,Normal
+train/Non-COVID/non_COVID (6488),train,NIH,Non-COVID
+train/Normal/Normal (4588),train,NIH,Normal
+train/Normal/Normal (4320),train,NIH,Normal
+train/Non-COVID/non_COVID (651),train,NIH,Non-COVID
+train/Normal/Normal (3412),train,NIH,Normal
+train/Non-COVID/non_COVID (937),train,NIH,Non-COVID
+train/Normal/Normal (4734),train,NIH,Normal
+train/Normal/Normal (11086),train,NIH,Normal
+train/Normal/Normal (10736),train,NIH,Normal
+train/Non-COVID/non_COVID (6533),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1819),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (6163),train,NIH,Non-COVID
+train/Normal/Normal (2988),train,NIH,Normal
+train/Non-COVID/non_COVID (1072),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2739),train,NIH,Non-COVID
+train/Normal/Normal (3498),train,NIH,Normal
+train/Normal/Normal (1928),train,NIH,Normal
+train/Non-COVID/non_COVID (6411),train,NIH,Non-COVID
+train/Normal/Normal (6353),train,NIH,Normal
+train/Non-COVID/non_COVID (3158),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2808),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (3159),train,NIH,Non-COVID
+train/Normal/Normal (1954),train,NIH,Normal
+train/Non-COVID/non_COVID (1025),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7591),train,NIH,Non-COVID
+train/Normal/Normal (2937),train,NIH,Normal
+train/Normal/Normal (10973),train,NIH,Normal
+train/Normal/Normal (5109),train,NIH,Normal
+train/Normal/Normal (3829),train,NIH,Normal
+train/Non-COVID/non_COVID (7873),train,NIH,Non-COVID
+train/Normal/Normal (3593),train,NIH,Normal
+train/Normal/Normal (6594),train,NIH,Normal
+train/Non-COVID/non_COVID (6891),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7991),train,NIH,Non-COVID
+train/Normal/Normal (5095),train,NIH,Normal
+train/Normal/Normal (1961),train,NIH,Normal
+train/Normal/Normal (5185),train,NIH,Normal
+train/Non-COVID/non_COVID (2963),train,NIH,Non-COVID
+train/Normal/Normal (3159),train,NIH,Normal
+train/Non-COVID/non_COVID (2581),train,NIH,Non-COVID
+train/Normal/Normal (2764),train,NIH,Normal
+train/Normal/Normal (4795),train,NIH,Normal
+train/Non-COVID/non_COVID (1985),train,NIH,Non-COVID
+train/Normal/Normal (3391),train,NIH,Normal
+train/Non-COVID/non_COVID (6761),train,NIH,Non-COVID
+train/Normal/Normal (4287),train,NIH,Normal
+train/Normal/Normal (4712),train,NIH,Normal
+train/Normal/Normal (6406),train,NIH,Normal
+train/Normal/Normal (6484),train,NIH,Normal
+train/Non-COVID/non_COVID (1843),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7706),train,NIH,Non-COVID
+train/Normal/Normal (10447),train,NIH,Normal
+train/Normal/Normal (6253),train,NIH,Normal
+train/Non-COVID/non_COVID (7989),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (8004),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (859),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2761),train,NIH,Non-COVID
+train/Normal/Normal (4381),train,NIH,Normal
+train/Non-COVID/non_COVID (6228),train,NIH,Non-COVID
+train/Normal/Normal (2086),train,NIH,Normal
+train/Non-COVID/non_COVID (7314),train,NIH,Non-COVID
+train/Normal/Normal (3533),train,NIH,Normal
+train/Non-COVID/non_COVID (1422),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7721),train,NIH,Non-COVID
+train/Normal/Normal (6378),train,NIH,Normal
+train/Non-COVID/non_COVID (1537),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2767),train,NIH,Non-COVID
+train/Normal/Normal (2696),train,NIH,Normal
+train/Normal/Normal (1596),train,NIH,Normal
+train/Normal/Normal (2619),train,NIH,Normal
+train/Non-COVID/non_COVID (344),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7121),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (631),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (6372),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (924),train,NIH,Non-COVID
+train/Normal/Normal (6610),train,NIH,Normal
+train/Normal/Normal (2276),train,NIH,Normal
+train/Normal/Normal (6091),train,NIH,Normal
+train/Normal/Normal (2316),train,NIH,Normal
+train/Normal/Normal (4663),train,NIH,Normal
+train/Non-COVID/non_COVID (1048),train,NIH,Non-COVID
+train/Normal/Normal (1635),train,NIH,Normal
+train/Non-COVID/non_COVID (2811),train,NIH,Non-COVID
+train/Normal/Normal (4854),train,NIH,Normal
+train/Normal/Normal (1872),train,NIH,Normal
+train/Normal/Normal (4561),train,NIH,Normal
+train/Non-COVID/non_COVID (6308),train,NIH,Non-COVID
+train/Normal/Normal (3399),train,NIH,Normal
+train/Non-COVID/non_COVID (3125),train,NIH,Non-COVID
+train/Normal/Normal (4267),train,NIH,Normal
+train/Normal/Normal (5871),train,NIH,Normal
+train/Non-COVID/non_COVID (1251),train,NIH,Non-COVID
+train/Normal/Normal (2563),train,NIH,Normal
+train/Non-COVID/non_COVID (2227),train,NIH,Non-COVID
+train/Normal/Normal (5851),train,NIH,Normal
+train/Non-COVID/non_COVID (6392),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (939),train,NIH,Non-COVID
+train/Normal/Normal (10698),train,NIH,Normal
+train/Non-COVID/non_COVID (6854),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2012),train,NIH,Non-COVID
+train/Normal/Normal (3477),train,NIH,Normal
+train/Non-COVID/non_COVID (1778),train,NIH,Non-COVID
+train/Normal/Normal (1481),train,NIH,Normal
+train/Non-COVID/non_COVID (3129),train,NIH,Non-COVID
+train/Normal/Normal (10664),train,NIH,Normal
+train/Normal/Normal (6305),train,NIH,Normal
+train/Non-COVID/non_COVID (298),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (6587),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1210),train,NIH,Non-COVID
+train/Normal/Normal (1617),train,NIH,Normal
+train/Normal/Normal (2868),train,NIH,Normal
+train/Normal/Normal (2033),train,NIH,Normal
+train/Non-COVID/non_COVID (7441),train,NIH,Non-COVID
+train/Normal/Normal (4943),train,NIH,Normal
+train/Non-COVID/non_COVID (7807),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1074),train,NIH,Non-COVID
+train/Non-COVID/Non_COVID (54),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (801),train,NIH,Non-COVID
+train/Normal/Normal (3053),train,NIH,Normal
+train/Normal/Normal (10337),train,NIH,Normal
+train/Non-COVID/non_COVID (235),train,NIH,Non-COVID
+train/Normal/Normal (5815),train,NIH,Normal
+train/Non-COVID/non_COVID (762),train,NIH,Non-COVID
+train/Normal/Normal (1433),train,NIH,Normal
+train/Non-COVID/non_COVID (1950),train,NIH,Non-COVID
+train/Normal/Normal (6416),train,NIH,Normal
+train/Normal/Normal (1518),train,NIH,Normal
+train/Non-COVID/non_COVID (2109),train,NIH,Non-COVID
+train/Normal/Normal (4111),train,NIH,Normal
+train/Non-COVID/non_COVID (1217),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1609),train,NIH,Non-COVID
+train/Normal/Normal (2367),train,NIH,Normal
+train/Normal/Normal (3551),train,NIH,Normal
+train/Non-COVID/non_COVID (7662),train,NIH,Non-COVID
+train/Normal/Normal (5072),train,NIH,Normal
+train/Normal/Normal (6514),train,NIH,Normal
+train/Normal/Normal (1779),train,NIH,Normal
+train/Normal/Normal (2092),train,NIH,Normal
+train/Non-COVID/non_COVID (349),train,NIH,Non-COVID
+train/Normal/Normal (2335),train,NIH,Normal
+train/Normal/Normal (2736),train,NIH,Normal
+train/Normal/Normal (10667),train,NIH,Normal
+train/Non-COVID/non_COVID (38),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (352),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7081),train,NIH,Non-COVID
+train/Normal/Normal (2860),train,NIH,Normal
+train/Normal/Normal (3450),train,NIH,Normal
+train/Normal/Normal (6598),train,NIH,Normal
+train/Normal/Normal (3443),train,NIH,Normal
+train/Non-COVID/non_COVID (2952),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (561),train,NIH,Non-COVID
+train/Normal/Normal (2872),train,NIH,Normal
+train/Normal/Normal (4254),train,NIH,Normal
+train/Non-COVID/non_COVID (7289),train,NIH,Non-COVID
+train/Normal/Normal (10595),train,NIH,Normal
+train/Non-COVID/non_COVID (6208),train,NIH,Non-COVID
+train/Normal/Normal (5128),train,NIH,Normal
+train/Normal/Normal (4323),train,NIH,Normal
+train/Non-COVID/non_COVID (1555),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7923),train,NIH,Non-COVID
+train/Normal/Normal (1925),train,NIH,Normal
+train/Non-COVID/non_COVID (6346),train,NIH,Non-COVID
+train/Normal/Normal (2186),train,NIH,Normal
+train/Normal/Normal (10681),train,NIH,Normal
+train/Normal/Normal (4048),train,NIH,Normal
+train/Non-COVID/non_COVID (754),train,NIH,Non-COVID
+train/Normal/Normal (2048),train,NIH,Normal
+train/Normal/Normal (11075),train,NIH,Normal
+train/Non-COVID/non_COVID (6435),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7647),train,NIH,Non-COVID
+train/Normal/Normal (3775),train,NIH,Normal
+train/Normal/Normal (3946),train,NIH,Normal
+train/Normal/Normal (6491),train,NIH,Normal
+train/Normal/Normal (3949),train,NIH,Normal
+train/Non-COVID/non_COVID (6548),train,NIH,Non-COVID
+train/Normal/Normal (10861),train,NIH,Normal
+train/Normal/Normal (4157),train,NIH,Normal
+train/Normal/Normal (10566),train,NIH,Normal
+train/Non-COVID/non_COVID (897),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1912),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2591),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (817),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (6189),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2520),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2189),train,NIH,Non-COVID
+train/Normal/Normal (10659),train,NIH,Normal
+train/Normal/Normal (10575),train,NIH,Normal
+train/Normal/Normal (6111),train,NIH,Normal
+train/Normal/Normal (4302),train,NIH,Normal
+train/Non-COVID/non_COVID (6861),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7855),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7795),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (3088),train,NIH,Non-COVID
+train/Normal/Normal (4715),train,NIH,Normal
+train/Non-COVID/non_COVID (6813),train,NIH,Non-COVID
+train/Normal/Normal (5215),train,NIH,Normal
+train/Normal/Normal (3506),train,NIH,Normal
+train/Normal/Normal (3324),train,NIH,Normal
+train/Normal/Normal (6039),train,NIH,Normal
+train/Normal/Normal (1701),train,NIH,Normal
+train/Non-COVID/non_COVID (7437),train,NIH,Non-COVID
+train/Normal/Normal (10553),train,NIH,Normal
+train/Normal/Normal (2480),train,NIH,Normal
+train/Normal/Normal (5124),train,NIH,Normal
+train/Normal/Normal (10294),train,NIH,Normal
+train/Non-COVID/non_COVID (7015),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7398),train,NIH,Non-COVID
+train/Normal/Normal (10307),train,NIH,Normal
+train/Non-COVID/non_COVID (1926),train,NIH,Non-COVID
+train/Normal/Normal (6374),train,NIH,Normal
+train/Non-COVID/non_COVID (1498),train,NIH,Non-COVID
+train/Normal/Normal (2129),train,NIH,Normal
+train/Non-COVID/non_COVID (2391),train,NIH,Non-COVID
+train/Normal/Normal (1419),train,NIH,Normal
+train/Non-COVID/non_COVID (1793),train,NIH,Non-COVID
+train/Normal/Normal (6257),train,NIH,Normal
+train/Normal/Normal (2074),train,NIH,Normal
+train/Normal/Normal (5739),train,NIH,Normal
+train/Non-COVID/non_COVID (1664),train,NIH,Non-COVID
+train/Normal/Normal (5032),train,NIH,Normal
+train/Non-COVID/non_COVID (921),train,NIH,Non-COVID
+train/Normal/Normal (6232),train,NIH,Normal
+train/Normal/Normal (5781),train,NIH,Normal
+train/Non-COVID/non_COVID (6972),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (494),train,NIH,Non-COVID
+train/Normal/Normal (4161),train,NIH,Normal
+train/Normal/Normal (3753),train,NIH,Normal
+train/Normal/Normal (10558),train,NIH,Normal
+train/Non-COVID/non_COVID (815),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1613),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (6559),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7049),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1132),train,NIH,Non-COVID
+train/Normal/Normal (3925),train,NIH,Normal
+train/Non-COVID/non_COVID (6826),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1867),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2025),train,NIH,Non-COVID
+train/Normal/Normal (3048),train,NIH,Normal
+train/Normal/Normal (3806),train,NIH,Normal
+train/Non-COVID/non_COVID (533),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (392),train,NIH,Non-COVID
+train/Normal/Normal (3097),train,NIH,Normal
+train/Non-COVID/non_COVID (3202),train,NIH,Non-COVID
+train/Normal/Normal (1943),train,NIH,Normal
+train/Non-COVID/non_COVID (662),train,NIH,Non-COVID
+train/Normal/Normal (5723),train,NIH,Normal
+train/Normal/Normal (10650),train,NIH,Normal
+train/Non-COVID/non_COVID (2875),train,NIH,Non-COVID
+train/Normal/Normal (2418),train,NIH,Normal
+train/Normal/Normal (3067),train,NIH,Normal
+train/Non-COVID/non_COVID (2543),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (3246),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2801),train,NIH,Non-COVID
+train/Normal/Normal (5812),train,NIH,Normal
+train/Normal/Normal (4786),train,NIH,Normal
+train/Normal/Normal (6120),train,NIH,Normal
+train/Non-COVID/non_COVID (2151),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7712),train,NIH,Non-COVID
+train/Normal/Normal (10297),train,NIH,Normal
+train/Non-COVID/non_COVID (305),train,NIH,Non-COVID
+train/Normal/Normal (4371),train,NIH,Normal
+train/Non-COVID/non_COVID (1437),train,NIH,Non-COVID
+train/Normal/Normal (10668),train,NIH,Normal
+train/Normal/Normal (10790),train,NIH,Normal
+train/Non-COVID/non_COVID (2084),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2889),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (3134),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (6995),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (894),train,NIH,Non-COVID
+train/Normal/Normal (2341),train,NIH,Normal
+train/Non-COVID/non_COVID (1575),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7817),train,NIH,Non-COVID
+train/Normal/Normal (10458),train,NIH,Normal
+train/Normal/Normal (1916),train,NIH,Normal
+train/Normal/Normal (5800),train,NIH,Normal
+train/Non-COVID/non_COVID (2565),train,NIH,Non-COVID
+train/Normal/Normal (10950),train,NIH,Normal
+train/Normal/Normal (3193),train,NIH,Normal
+train/Normal/Normal (6138),train,NIH,Normal
+train/Non-COVID/non_COVID (1839),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (288),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1615),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1320),train,NIH,Non-COVID
+train/Normal/Normal (3186),train,NIH,Normal
+train/Normal/Normal (2953),train,NIH,Normal
+train/Normal/Normal (4744),train,NIH,Normal
+train/Non-COVID/non_COVID (6840),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (3141),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2833),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (227),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (308),train,NIH,Non-COVID
+train/Normal/Normal (3545),train,NIH,Normal
+train/Normal/Normal (4260),train,NIH,Normal
+train/Non-COVID/Non_COVID (78),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (6752),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1285),train,NIH,Non-COVID
+train/Normal/Normal (5068),train,NIH,Normal
+train/Non-COVID/non_COVID (1535),train,NIH,Non-COVID
+train/Normal/Normal (5923),train,NIH,Normal
+train/Normal/Normal (1470),train,NIH,Normal
+train/Normal/Normal (2110),train,NIH,Normal
+train/Non-COVID/non_COVID (2912),train,NIH,Non-COVID
+train/Normal/Normal (10873),train,NIH,Normal
+train/Normal/Normal (5964),train,NIH,Normal
+train/Non-COVID/non_COVID (2979),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1022),train,NIH,Non-COVID
+train/Normal/Normal (1732),train,NIH,Normal
+train/Normal/Normal (6473),train,NIH,Normal
+train/Normal/Normal (6540),train,NIH,Normal
+train/Normal/Normal (1523),train,NIH,Normal
+train/Non-COVID/non_COVID (2965),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7843),train,NIH,Non-COVID
+train/Normal/Normal (6059),train,NIH,Normal
+train/Normal/Normal (3365),train,NIH,Normal
+train/Normal/Normal (6088),train,NIH,Normal
+train/Normal/Normal (4842),train,NIH,Normal
+train/Non-COVID/non_COVID (2141),train,NIH,Non-COVID
+train/Normal/Normal (2867),train,NIH,Normal
+train/Normal/Normal (2873),train,NIH,Normal
+train/Normal/Normal (3940),train,NIH,Normal
+train/Normal/Normal (2977),train,NIH,Normal
+train/Normal/Normal (5113),train,NIH,Normal
+train/Non-COVID/non_COVID (2983),train,NIH,Non-COVID
+train/Normal/Normal (1474),train,NIH,Normal
+train/Non-COVID/non_COVID (1045),train,NIH,Non-COVID
+train/Normal/Normal (6026),train,NIH,Normal
+train/Normal/Normal (6328),train,NIH,Normal
+train/Non-COVID/non_COVID (2442),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7182),train,NIH,Non-COVID
+train/Normal/Normal (1739),train,NIH,Normal
+train/Normal/Normal (10625),train,NIH,Normal
+train/Normal/Normal (2705),train,NIH,Normal
+train/Non-COVID/non_COVID (1518),train,NIH,Non-COVID
+train/Normal/Normal (1789),train,NIH,Normal
+train/Normal/Normal (2084),train,NIH,Normal
+train/Non-COVID/non_COVID (6535),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (249),train,NIH,Non-COVID
+train/Normal/Normal (6422),train,NIH,Normal
+train/Normal/Normal (4504),train,NIH,Normal
+train/Non-COVID/non_COVID (14),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1432),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (636),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2638),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (3077),train,NIH,Non-COVID
+train/Normal/Normal (4333),train,NIH,Normal
+train/Normal/Normal (4551),train,NIH,Normal
+train/Non-COVID/non_COVID (6413),train,NIH,Non-COVID
+train/Normal/Normal (1831),train,NIH,Normal
+train/Normal/Normal (1913),train,NIH,Normal
+train/Non-COVID/non_COVID (444),train,NIH,Non-COVID
+train/Normal/Normal (5099),train,NIH,Normal
+train/Normal/Normal (2077),train,NIH,Normal
+train/Non-COVID/non_COVID (6787),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7095),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7203),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (6831),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2188),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7456),train,NIH,Non-COVID
+train/Normal/Normal (3552),train,NIH,Normal
+train/Non-COVID/non_COVID (6366),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (1884),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (103),train,NIH,Non-COVID
+train/Normal/Normal (2173),train,NIH,Normal
+train/Non-COVID/non_COVID (536),train,NIH,Non-COVID
+train/Normal/Normal (5132),train,NIH,Normal
+train/Normal/Normal (1639),train,NIH,Normal
+train/Normal/Normal (4887),train,NIH,Normal
+train/Normal/Normal (1532),train,NIH,Normal
+train/Non-COVID/non_COVID (6344),train,NIH,Non-COVID
+train/Normal/Normal (4754),train,NIH,Normal
+train/Normal/Normal (1407),train,NIH,Normal
+train/Normal/Normal (1977),train,NIH,Normal
+train/Normal/Normal (4268),train,NIH,Normal
+train/Non-COVID/non_COVID (362),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7614),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7080),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (609),train,NIH,Non-COVID
+train/Normal/Normal (3123),train,NIH,Normal
+train/Non-COVID/non_COVID (386),train,NIH,Non-COVID
+train/Normal/Normal (6175),train,NIH,Normal
+train/Normal/Normal (4717),train,NIH,Normal
+train/Normal/Normal (5702),train,NIH,Normal
+train/Normal/Normal (2979),train,NIH,Normal
+train/Normal/Normal (5848),train,NIH,Normal
+train/Normal/Normal (1602),train,NIH,Normal
+train/Normal/Normal (4992),train,NIH,Normal
+train/Non-COVID/non_COVID (1155),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (6984),train,NIH,Non-COVID
+train/Normal/Normal (2252),train,NIH,Normal
+train/Normal/Normal (4295),train,NIH,Normal
+train/Normal/Normal (1669),train,NIH,Normal
+train/Non-COVID/non_COVID (1637),train,NIH,Non-COVID
+train/Normal/Normal (3987),train,NIH,Normal
+train/Normal/Normal (1472),train,NIH,Normal
+train/Normal/Normal (5803),train,NIH,Normal
+train/Non-COVID/non_COVID (6858),train,NIH,Non-COVID
+train/Normal/Normal (3530),train,NIH,Normal
+train/Normal/Normal (4580),train,NIH,Normal
+train/Non-COVID/non_COVID (8035),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (6598),train,NIH,Non-COVID
+train/Normal/Normal (3224),train,NIH,Normal
+train/Non-COVID/non_COVID (1764),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7249),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7900),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7723),train,NIH,Non-COVID
+train/Normal/Normal (2827),train,NIH,Normal
+train/Non-COVID/non_COVID (1336),train,NIH,Non-COVID
+train/Non-COVID/Non_COVID (59),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (2553),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (578),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (6383),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (7630),train,NIH,Non-COVID
+train/Normal/Normal (4960),train,NIH,Normal
+train/Normal/Normal (5897),train,NIH,Normal
+train/Normal/Normal (11060),train,NIH,Normal
+train/Normal/Normal (5112),train,NIH,Normal
+train/Non-COVID/non_COVID (1232),train,NIH,Non-COVID
+train/Normal/Normal (1548),train,NIH,Normal
+train/Non-COVID/non_COVID (7091),train,NIH,Non-COVID
+train/Normal/Normal (10791),train,NIH,Normal
+train/Non-COVID/non_COVID (1585),train,NIH,Non-COVID
+train/Normal/Normal (11005),train,NIH,Normal
+train/Normal/Normal (2016),train,NIH,Normal
+train/Normal/Normal (6167),train,NIH,Normal
+train/Normal/Normal (1960),train,NIH,Normal
+train/Non-COVID/non_COVID (6461),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (6294),train,NIH,Non-COVID
+train/Normal/Normal (6511),train,NIH,Normal
+train/Non-COVID/non_COVID (6922),train,NIH,Non-COVID
+train/Normal/Normal (5107),train,NIH,Normal
+train/Normal/Normal (6105),train,NIH,Normal
+train/Non-COVID/non_COVID (7221),train,NIH,Non-COVID
+train/Non-COVID/non_COVID (8657),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9274),train,Kermany,Non-COVID
+train/Normal/Normal (11143),train,Kermany,Normal
+train/Non-COVID/non_COVID (8172),train,Kermany,Non-COVID
+train/Normal/Normal (11440),train,Kermany,Normal
+train/Non-COVID/non_COVID (9551),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8601),train,Kermany,Non-COVID
+train/Normal/Normal (11614),train,Kermany,Normal
+train/Non-COVID/non_COVID (10031),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10290),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9982),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8158),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8396),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9362),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9836),train,Kermany,Non-COVID
+train/Normal/Normal (11648),train,Kermany,Normal
+train/Non-COVID/non_COVID (10159),train,Kermany,Non-COVID
+train/Normal/Normal (11366),train,Kermany,Normal
+train/Non-COVID/non_COVID (10223),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10079),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10576),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10006),train,Kermany,Non-COVID
+train/Normal/Normal (11810),train,Kermany,Normal
+train/Non-COVID/non_COVID (8283),train,Kermany,Non-COVID
+train/Normal/Normal (11561),train,Kermany,Normal
+train/Non-COVID/non_COVID (8857),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9940),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8637),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8450),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9942),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8530),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8698),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8386),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9733),train,Kermany,Non-COVID
+train/Normal/Normal (11321),train,Kermany,Normal
+train/Non-COVID/non_COVID (9832),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8907),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10358),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9715),train,Kermany,Non-COVID
+train/Normal/Normal (11453),train,Kermany,Normal
+train/Non-COVID/non_COVID (8747),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8197),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10021),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8227),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10197),train,Kermany,Non-COVID
+train/Normal/Normal (11970),train,Kermany,Normal
+train/Normal/Normal (11365),train,Kermany,Normal
+train/Non-COVID/non_COVID (9144),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9141),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8275),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8495),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8348),train,Kermany,Non-COVID
+train/Normal/Normal (11251),train,Kermany,Normal
+train/Normal/Normal (11280),train,Kermany,Normal
+train/Non-COVID/non_COVID (8588),train,Kermany,Non-COVID
+train/Normal/Normal (11940),train,Kermany,Normal
+train/Non-COVID/non_COVID (9910),train,Kermany,Non-COVID
+train/Normal/Normal (11791),train,Kermany,Normal
+train/Non-COVID/non_COVID (9203),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9696),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9858),train,Kermany,Non-COVID
+train/Normal/Normal (11670),train,Kermany,Normal
+train/Non-COVID/non_COVID (10050),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9082),train,Kermany,Non-COVID
+train/Normal/Normal (11968),train,Kermany,Normal
+train/Normal/Normal (11845),train,Kermany,Normal
+train/Normal/Normal (11317),train,Kermany,Normal
+train/Non-COVID/non_COVID (8355),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9099),train,Kermany,Non-COVID
+train/Normal/Normal (11633),train,Kermany,Normal
+train/Non-COVID/non_COVID (10516),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10509),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9565),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8819),train,Kermany,Non-COVID
+train/Normal/Normal (11776),train,Kermany,Normal
+train/Non-COVID/non_COVID (8274),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9583),train,Kermany,Non-COVID
+train/Normal/Normal (11665),train,Kermany,Normal
+train/Normal/Normal (11978),train,Kermany,Normal
+train/Non-COVID/non_COVID (10592),train,Kermany,Non-COVID
+train/Normal/Normal (11222),train,Kermany,Normal
+train/Non-COVID/non_COVID (9225),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10066),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10524),train,Kermany,Non-COVID
+train/Normal/Normal (11285),train,Kermany,Normal
+train/Non-COVID/non_COVID (10359),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9215),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9790),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8502),train,Kermany,Non-COVID
+train/Normal/Normal (11925),train,Kermany,Normal
+train/Non-COVID/non_COVID (8993),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8706),train,Kermany,Non-COVID
+train/Normal/Normal (11457),train,Kermany,Normal
+train/Normal/Normal (11171),train,Kermany,Normal
+train/Normal/Normal (11909),train,Kermany,Normal
+train/Non-COVID/non_COVID (9609),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10255),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8897),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8669),train,Kermany,Non-COVID
+train/Normal/Normal (11807),train,Kermany,Normal
+train/Normal/Normal (11158),train,Kermany,Normal
+train/Normal/Normal (11856),train,Kermany,Normal
+train/Non-COVID/non_COVID (8939),train,Kermany,Non-COVID
+train/Normal/Normal (11283),train,Kermany,Normal
+train/Non-COVID/non_COVID (9347),train,Kermany,Non-COVID
+train/Normal/Normal (11661),train,Kermany,Normal
+train/Non-COVID/non_COVID (8412),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10028),train,Kermany,Non-COVID
+train/Normal/Normal (11971),train,Kermany,Normal
+train/Non-COVID/non_COVID (9490),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10149),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10588),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8231),train,Kermany,Non-COVID
+train/Normal/Normal (11146),train,Kermany,Normal
+train/Non-COVID/non_COVID (9740),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9771),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9060),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8403),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10309),train,Kermany,Non-COVID
+train/Normal/Normal (11619),train,Kermany,Normal
+train/Non-COVID/non_COVID (9211),train,Kermany,Non-COVID
+train/Normal/Normal (11616),train,Kermany,Normal
+train/Normal/Normal (11126),train,Kermany,Normal
+train/Non-COVID/non_COVID (8959),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9491),train,Kermany,Non-COVID
+train/Normal/Normal (11659),train,Kermany,Normal
+train/Normal/Normal (11190),train,Kermany,Normal
+train/Non-COVID/non_COVID (8229),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10174),train,Kermany,Non-COVID
+train/Normal/Normal (11271),train,Kermany,Normal
+train/Non-COVID/non_COVID (10535),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10047),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10005),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10083),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8967),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8243),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9511),train,Kermany,Non-COVID
+train/Normal/Normal (11938),train,Kermany,Normal
+train/Normal/Normal (11897),train,Kermany,Normal
+train/Normal/Normal (11543),train,Kermany,Normal
+train/Non-COVID/non_COVID (10166),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10048),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8635),train,Kermany,Non-COVID
+train/Normal/Normal (11419),train,Kermany,Normal
+train/Normal/Normal (11481),train,Kermany,Normal
+train/Normal/Normal (11857),train,Kermany,Normal
+train/Normal/Normal (11441),train,Kermany,Normal
+train/Non-COVID/non_COVID (8251),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9238),train,Kermany,Non-COVID
+train/Normal/Normal (11719),train,Kermany,Normal
+train/Non-COVID/non_COVID (9517),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9875),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10318),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8155),train,Kermany,Non-COVID
+train/Normal/Normal (11463),train,Kermany,Normal
+train/Non-COVID/non_COVID (8620),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9248),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10311),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9443),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9257),train,Kermany,Non-COVID
+train/Normal/Normal (11876),train,Kermany,Normal
+train/Non-COVID/non_COVID (9324),train,Kermany,Non-COVID
+train/Normal/Normal (11710),train,Kermany,Normal
+train/Non-COVID/non_COVID (9470),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10568),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8157),train,Kermany,Non-COVID
+train/Normal/Normal (11656),train,Kermany,Normal
+train/Non-COVID/non_COVID (10049),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9991),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8523),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8836),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9859),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9338),train,Kermany,Non-COVID
+train/Normal/Normal (11746),train,Kermany,Normal
+train/Non-COVID/non_COVID (8238),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9357),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9479),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9441),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10378),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9549),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8666),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9917),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10534),train,Kermany,Non-COVID
+train/Normal/Normal (11350),train,Kermany,Normal
+train/Non-COVID/non_COVID (9703),train,Kermany,Non-COVID
+train/Normal/Normal (11516),train,Kermany,Normal
+train/Normal/Normal (11679),train,Kermany,Normal
+train/Non-COVID/non_COVID (9466),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10533),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10526),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8178),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10272),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10163),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9923),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8233),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9755),train,Kermany,Non-COVID
+train/Normal/Normal (11319),train,Kermany,Normal
+train/Non-COVID/non_COVID (8308),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8277),train,Kermany,Non-COVID
+train/Normal/Normal (11979),train,Kermany,Normal
+train/Non-COVID/non_COVID (8664),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9218),train,Kermany,Non-COVID
+train/Normal/Normal (11314),train,Kermany,Normal
+train/Normal/Normal (11566),train,Kermany,Normal
+train/Non-COVID/non_COVID (9798),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9438),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10004),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8602),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8239),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8794),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9680),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9289),train,Kermany,Non-COVID
+train/Normal/Normal (11114),train,Kermany,Normal
+train/Non-COVID/non_COVID (8920),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9632),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10414),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8873),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9084),train,Kermany,Non-COVID
+train/Normal/Normal (11781),train,Kermany,Normal
+train/Non-COVID/non_COVID (8218),train,Kermany,Non-COVID
+train/Normal/Normal (11956),train,Kermany,Normal
+train/Non-COVID/non_COVID (9977),train,Kermany,Non-COVID
+train/Normal/Normal (11783),train,Kermany,Normal
+train/Non-COVID/non_COVID (10286),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10413),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8177),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8975),train,Kermany,Non-COVID
+train/Normal/Normal (11527),train,Kermany,Normal
+train/Non-COVID/non_COVID (10337),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8326),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9803),train,Kermany,Non-COVID
+train/Normal/Normal (11889),train,Kermany,Normal
+train/Non-COVID/non_COVID (9473),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8827),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8614),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9147),train,Kermany,Non-COVID
+train/Normal/Normal (11687),train,Kermany,Normal
+train/Non-COVID/non_COVID (9915),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8996),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10003),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8212),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8994),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9055),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10191),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8527),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10061),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9190),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8558),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8143),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10211),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8204),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10394),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8415),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8888),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9543),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9172),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8820),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9741),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9177),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10475),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9236),train,Kermany,Non-COVID
+train/Normal/Normal (11318),train,Kermany,Normal
+train/Normal/Normal (11189),train,Kermany,Normal
+train/Non-COVID/non_COVID (9639),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8315),train,Kermany,Non-COVID
+train/Normal/Normal (11820),train,Kermany,Normal
+train/Non-COVID/non_COVID (8473),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8838),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8917),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8420),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8754),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10462),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9904),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9393),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9810),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9108),train,Kermany,Non-COVID
+train/Normal/Normal (11770),train,Kermany,Normal
+train/Non-COVID/non_COVID (8153),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10431),train,Kermany,Non-COVID
+train/Normal/Normal (11309),train,Kermany,Normal
+train/Normal/Normal (11310),train,Kermany,Normal
+train/Non-COVID/non_COVID (8683),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8534),train,Kermany,Non-COVID
+train/Normal/Normal (11535),train,Kermany,Normal
+train/Normal/Normal (11826),train,Kermany,Normal
+train/Non-COVID/non_COVID (9023),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8381),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8941),train,Kermany,Non-COVID
+train/Normal/Normal (11302),train,Kermany,Normal
+train/Non-COVID/non_COVID (9597),train,Kermany,Non-COVID
+train/Normal/Normal (11652),train,Kermany,Normal
+train/Non-COVID/non_COVID (9230),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8408),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10201),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10537),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9628),train,Kermany,Non-COVID
+train/Normal/Normal (11553),train,Kermany,Normal
+train/Non-COVID/non_COVID (10169),train,Kermany,Non-COVID
+train/Normal/Normal (11354),train,Kermany,Normal
+train/Non-COVID/non_COVID (10370),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9018),train,Kermany,Non-COVID
+train/Normal/Normal (11816),train,Kermany,Normal
+train/Non-COVID/non_COVID (9509),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10023),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8603),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9956),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10423),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10577),train,Kermany,Non-COVID
+train/Normal/Normal (11443),train,Kermany,Normal
+train/Non-COVID/non_COVID (8521),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8878),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9670),train,Kermany,Non-COVID
+train/Normal/Normal (11590),train,Kermany,Normal
+train/Normal/Normal (11578),train,Kermany,Normal
+train/Non-COVID/non_COVID (10593),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8724),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10235),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9808),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9862),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8457),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10221),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9056),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10493),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9847),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8159),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8242),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9998),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8627),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8226),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8938),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9462),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10550),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9711),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8843),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8384),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8151),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10485),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10362),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8162),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8568),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8551),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9344),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8472),train,Kermany,Non-COVID
+train/Normal/Normal (11533),train,Kermany,Normal
+train/Normal/Normal (11997),train,Kermany,Normal
+train/Normal/Normal (11110),train,Kermany,Normal
+train/Non-COVID/non_COVID (9096),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10339),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10273),train,Kermany,Non-COVID
+train/Normal/Normal (11485),train,Kermany,Normal
+train/Non-COVID/non_COVID (8452),train,Kermany,Non-COVID
+train/Normal/Normal (11712),train,Kermany,Normal
+train/Non-COVID/non_COVID (10300),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10123),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10451),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10245),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9856),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9431),train,Kermany,Non-COVID
+train/Normal/Normal (11216),train,Kermany,Normal
+train/Normal/Normal (11685),train,Kermany,Normal
+train/Non-COVID/non_COVID (9822),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10405),train,Kermany,Non-COVID
+train/Normal/Normal (11257),train,Kermany,Normal
+train/Normal/Normal (11963),train,Kermany,Normal
+train/Normal/Normal (11109),train,Kermany,Normal
+train/Normal/Normal (11859),train,Kermany,Normal
+train/Non-COVID/non_COVID (10280),train,Kermany,Non-COVID
+train/Normal/Normal (11794),train,Kermany,Normal
+train/Non-COVID/non_COVID (9169),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10429),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9672),train,Kermany,Non-COVID
+train/Normal/Normal (11841),train,Kermany,Normal
+train/Non-COVID/non_COVID (8329),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9912),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9306),train,Kermany,Non-COVID
+train/Normal/Normal (11977),train,Kermany,Normal
+train/Non-COVID/non_COVID (8916),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10424),train,Kermany,Non-COVID
+train/Normal/Normal (11201),train,Kermany,Normal
+train/Non-COVID/non_COVID (9889),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9825),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8987),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9269),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9556),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8815),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8581),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8947),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9806),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8647),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8822),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10374),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10321),train,Kermany,Non-COVID
+train/Normal/Normal (11387),train,Kermany,Normal
+train/Normal/Normal (11565),train,Kermany,Normal
+train/Non-COVID/non_COVID (9925),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9161),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9975),train,Kermany,Non-COVID
+train/Normal/Normal (11868),train,Kermany,Normal
+train/Non-COVID/non_COVID (8810),train,Kermany,Non-COVID
+train/Normal/Normal (11370),train,Kermany,Normal
+train/Non-COVID/non_COVID (10324),train,Kermany,Non-COVID
+train/Normal/Normal (11287),train,Kermany,Normal
+train/Normal/Normal (11434),train,Kermany,Normal
+train/Non-COVID/non_COVID (10543),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10067),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9722),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8270),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10490),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8714),train,Kermany,Non-COVID
+train/Normal/Normal (11682),train,Kermany,Normal
+train/Normal/Normal (11524),train,Kermany,Normal
+train/Normal/Normal (11723),train,Kermany,Normal
+train/Non-COVID/non_COVID (10308),train,Kermany,Non-COVID
+train/Normal/Normal (11112),train,Kermany,Normal
+train/Normal/Normal (11439),train,Kermany,Normal
+train/Non-COVID/non_COVID (8169),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10075),train,Kermany,Non-COVID
+train/Normal/Normal (11362),train,Kermany,Normal
+train/Normal/Normal (11488),train,Kermany,Normal
+train/Non-COVID/non_COVID (8272),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8365),train,Kermany,Non-COVID
+train/Normal/Normal (11847),train,Kermany,Normal
+train/Non-COVID/non_COVID (8682),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8215),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8401),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8885),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10585),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8583),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10547),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9395),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8339),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9160),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10089),train,Kermany,Non-COVID
+train/Normal/Normal (11952),train,Kermany,Normal
+train/Non-COVID/non_COVID (9793),train,Kermany,Non-COVID
+train/Normal/Normal (11885),train,Kermany,Normal
+train/Non-COVID/non_COVID (8823),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8148),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8655),train,Kermany,Non-COVID
+train/Normal/Normal (11311),train,Kermany,Normal
+train/Normal/Normal (11240),train,Kermany,Normal
+train/Normal/Normal (11825),train,Kermany,Normal
+train/Non-COVID/non_COVID (8923),train,Kermany,Non-COVID
+train/Normal/Normal (11849),train,Kermany,Normal
+train/Non-COVID/non_COVID (9592),train,Kermany,Non-COVID
+train/Normal/Normal (11838),train,Kermany,Normal
+train/Non-COVID/non_COVID (8631),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10460),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8207),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9380),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9337),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9705),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8498),train,Kermany,Non-COVID
+train/Normal/Normal (11108),train,Kermany,Normal
+train/Normal/Normal (11418),train,Kermany,Normal
+train/Non-COVID/non_COVID (9461),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9943),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10055),train,Kermany,Non-COVID
+train/Normal/Normal (11913),train,Kermany,Normal
+train/Normal/Normal (11228),train,Kermany,Normal
+train/Non-COVID/non_COVID (8475),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10600),train,Kermany,Non-COVID
+train/Normal/Normal (11430),train,Kermany,Normal
+train/Non-COVID/non_COVID (9781),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8692),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9780),train,Kermany,Non-COVID
+train/Normal/Normal (11760),train,Kermany,Normal
+train/Normal/Normal (11547),train,Kermany,Normal
+train/Non-COVID/non_COVID (10377),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8723),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10125),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10586),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8965),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9388),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9649),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10483),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10433),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10062),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9465),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8639),train,Kermany,Non-COVID
+train/Normal/Normal (11410),train,Kermany,Normal
+train/Non-COVID/non_COVID (8156),train,Kermany,Non-COVID
+train/Normal/Normal (11303),train,Kermany,Normal
+train/Non-COVID/non_COVID (9241),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9421),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8805),train,Kermany,Non-COVID
+train/Normal/Normal (11185),train,Kermany,Normal
+train/Normal/Normal (11204),train,Kermany,Normal
+train/Non-COVID/non_COVID (8222),train,Kermany,Non-COVID
+train/Normal/Normal (11140),train,Kermany,Normal
+train/Non-COVID/non_COVID (9681),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8913),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9074),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8989),train,Kermany,Non-COVID
+train/Normal/Normal (11415),train,Kermany,Normal
+train/Normal/Normal (11391),train,Kermany,Normal
+train/Non-COVID/non_COVID (9256),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8419),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9843),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10091),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8335),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9914),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9518),train,Kermany,Non-COVID
+train/Normal/Normal (11638),train,Kermany,Normal
+train/Non-COVID/non_COVID (10205),train,Kermany,Non-COVID
+train/Normal/Normal (11751),train,Kermany,Normal
+train/Non-COVID/non_COVID (8864),train,Kermany,Non-COVID
+train/Normal/Normal (11747),train,Kermany,Normal
+train/Non-COVID/non_COVID (9659),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9320),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8380),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8721),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9475),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10074),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9826),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8634),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9611),train,Kermany,Non-COVID
+train/Normal/Normal (11496),train,Kermany,Normal
+train/Non-COVID/non_COVID (8453),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9372),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9979),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8421),train,Kermany,Non-COVID
+train/Normal/Normal (11473),train,Kermany,Normal
+train/Non-COVID/non_COVID (10506),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10448),train,Kermany,Non-COVID
+train/Normal/Normal (11191),train,Kermany,Normal
+train/Non-COVID/non_COVID (9537),train,Kermany,Non-COVID
+train/Normal/Normal (11691),train,Kermany,Normal
+train/Non-COVID/non_COVID (10271),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8134),train,Kermany,Non-COVID
+train/Normal/Normal (11159),train,Kermany,Normal
+train/Non-COVID/non_COVID (8462),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9052),train,Kermany,Non-COVID
+train/Normal/Normal (11750),train,Kermany,Normal
+train/Non-COVID/non_COVID (9824),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10024),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10241),train,Kermany,Non-COVID
+train/Normal/Normal (11207),train,Kermany,Normal
+train/Non-COVID/non_COVID (9185),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9184),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8337),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9754),train,Kermany,Non-COVID
+train/Normal/Normal (11577),train,Kermany,Normal
+train/Non-COVID/non_COVID (10015),train,Kermany,Non-COVID
+train/Normal/Normal (11282),train,Kermany,Normal
+train/Non-COVID/non_COVID (10237),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10283),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8354),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8145),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10098),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9988),train,Kermany,Non-COVID
+train/Normal/Normal (11912),train,Kermany,Normal
+train/Normal/Normal (11323),train,Kermany,Normal
+train/Non-COVID/non_COVID (9053),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10542),train,Kermany,Non-COVID
+train/Normal/Normal (11915),train,Kermany,Normal
+train/Non-COVID/non_COVID (10186),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9913),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9454),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9555),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10154),train,Kermany,Non-COVID
+train/Normal/Normal (11924),train,Kermany,Normal
+train/Normal/Normal (11654),train,Kermany,Normal
+train/Non-COVID/non_COVID (9217),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8266),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9969),train,Kermany,Non-COVID
+train/Normal/Normal (11147),train,Kermany,Normal
+train/Non-COVID/non_COVID (9458),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10395),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8208),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9558),train,Kermany,Non-COVID
+train/Normal/Normal (11152),train,Kermany,Normal
+train/Non-COVID/non_COVID (10261),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8171),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (10518),train,Kermany,Non-COVID
+train/Normal/Normal (11156),train,Kermany,Normal
+train/Non-COVID/non_COVID (8582),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8930),train,Kermany,Non-COVID
+train/Normal/Normal (11892),train,Kermany,Normal
+train/Normal/Normal (11259),train,Kermany,Normal
+train/Non-COVID/non_COVID (10354),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9088),train,Kermany,Non-COVID
+train/Normal/Normal (11517),train,Kermany,Normal
+train/Non-COVID/non_COVID (9968),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8943),train,Kermany,Non-COVID
+train/Normal/Normal (11462),train,Kermany,Normal
+train/Non-COVID/non_COVID (10291),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8373),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8504),train,Kermany,Non-COVID
+train/Normal/Normal (11995),train,Kermany,Normal
+train/Non-COVID/non_COVID (10511),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8701),train,Kermany,Non-COVID
+train/Normal/Normal (11749),train,Kermany,Normal
+train/Non-COVID/non_COVID (8961),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8550),train,Kermany,Non-COVID
+train/Normal/Normal (11137),train,Kermany,Normal
+train/Non-COVID/non_COVID (8780),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9284),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (8548),train,Kermany,Non-COVID
+train/Non-COVID/non_COVID (9571),train,Kermany,Non-COVID
+val/COVID-19/sub-S09551_ses-E16982_acq-2_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09673_ses-E22684_run-1_bp-chest_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12145_ses-E23967_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12071_ses-E23799_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S11982_ses-E23465_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S11905_ses-E26230_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09705_ses-E23379_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09621_ses-E16492_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09520_ses-E24107_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09680_ses-E16590_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S11889_ses-E24275_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09662_ses-E21005_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12079_ses-E24188_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09683_ses-E21135_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09529_ses-E16369_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09670_ses-E22086_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09550_ses-E16397_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09714_ses-E25916_acq-1_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12040_ses-E25522_acq-2_run-1_bp-chest_vp-ll_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09657_ses-E16553_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12112_ses-E25841_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09522_ses-E16360_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09701_ses-E16622_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09670_ses-E19746_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S11986_ses-E26704_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12030_ses-E23632_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09531_ses-E20968_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09603_ses-E18961_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12045_ses-E23669_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09642_ses-E24842_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09555_ses-E22093_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12076_ses-E24822_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12087_ses-E24248_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09533_ses-E16375_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09527_ses-E19218_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09690_ses-E16605_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S11923_ses-E23099_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09725_ses-E26526_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S11974_ses-E23881_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12019_ses-E25729_acq-1_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09656_ses-E27060_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12007_ses-E23554_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S11913_ses-E23048_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09548_ses-E16746_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S11961_ses-E23361_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09662_ses-E22686_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09550_ses-E17838_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09728_ses-E22904_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12172_ses-E24048_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12002_ses-E23524_acq-1_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S11907_ses-E23025_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09687_ses-E18005_run-1_bp-chest_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S11870_ses-E22812_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S11994_ses-E23508_acq-1_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S11929_ses-E23190_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09735_ses-E16678_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S11974_ses-E23431_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09700_ses-E19686_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12145_ses-E26187_acq-1_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09711_ses-E23411_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12079_ses-E26544_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09700_ses-E20216_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12001_ses-E25315_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S11973_ses-E23424_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09603_ses-E16466_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S11979_ses-E23900_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09683_ses-E20627_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09548_ses-E23051_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09578_ses-E21323_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09673_ses-E19739_run-1_bp-chest_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09549_ses-E19265_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09683_ses-E24266_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09607_ses-E16472_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09692_ses-E17183_acq-2_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09683_ses-E21483_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09651_ses-E16807_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09559_ses-E26254_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09603_ses-E20811_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09543_ses-E16388_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S11968_ses-E24336_acq-3_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09645_ses-E18935_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12152_ses-E23989_acq-1_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09577_ses-E24452_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12141_ses-E23953_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09651_ses-E20193_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09747_ses-E26509_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12178_ses-E24063_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12099_ses-E26293_acq-1_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09554_ses-E16401_run-2_bp-chest_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09750_ses-E16711_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12109_ses-E23843_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09747_ses-E23655_run-1_bp-chest_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09705_ses-E16630_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12134_ses-E23935_acq-1_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12052_ses-E24844_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S11920_ses-E26023_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09556_ses-E22890_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09583_ses-E20623_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09697_ses-E26861_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12080_ses-E23764_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09729_ses-E17168_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09632_ses-E21267_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09562_ses-E16411_run-2_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09548_ses-E16395_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09580_ses-E24448_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S11934_ses-E27046_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12184_ses-E24095_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09662_ses-E20718_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09616_ses-E21719_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S11958_ses-E25730_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12050_ses-E25566_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09609_ses-E25797_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09551_ses-E17378_acq-2_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S11877_ses-E22879_run-1_bp-chest_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12105_ses-E23834_acq-1_run-1_bp-chest_vp-ll_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S11980_ses-E23904_acq-1_run-1_bp-chest_vp-ll_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12173_ses-E24495_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12157_ses-E24010_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12132_ses-E23924_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09517_ses-E16352_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12126_ses-E23897_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09711_ses-E20994_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09736_ses-E24647_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12091_ses-E23786_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12043_ses-E23663_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S11980_ses-E26169_acq-1_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09662_ses-E19728_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S11980_ses-E23453_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09734_ses-E21476_acq-1_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09601_ses-E25208_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09620_ses-E24749_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09692_ses-E18439_run-1_bp-chest_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12192_ses-E24123_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12006_ses-E23549_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09520_ses-E26498_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12172_ses-E25387_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09723_ses-E25934_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12163_ses-E24023_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09584_ses-E27094_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09620_ses-E23680_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09683_ses-E22571_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S11956_ses-E23351_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09716_ses-E16647_run-1_bp-chest_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09556_ses-E16403_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09689_ses-E22007_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09551_ses-E16578_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09681_ses-E17859_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S11889_ses-E26209_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09582_ses-E22778_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09673_ses-E16742_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09579_ses-E24688_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12162_ses-E24022_run-1_bp-chest_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09669_ses-E16870_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09559_ses-E16406_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09611_ses-E26992_acq-1_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09705_ses-E22346_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12033_ses-E24084_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09723_ses-E25066_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12077_ses-E23754_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09686_ses-E17176_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09577_ses-E18351_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09636_ses-E16520_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09586_ses-E24710_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S11959_ses-E23358_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S11880_ses-E22905_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09670_ses-E17925_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09601_ses-E19211_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09593_ses-E16453_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12154_ses-E23995_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12048_ses-E23676_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S11933_ses-E23212_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09653_ses-E16543_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12042_ses-E25225_acq-1_run-1_bp-chest_vp-ll_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S11900_ses-E23011_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09603_ses-E17094_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09671_ses-E16579_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S11896_ses-E24859_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09673_ses-E19171_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09563_ses-E16573_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12182_ses-E24513_run-1_bp-chest_vp-ap_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09692_ses-E22600_run-1_bp-chest_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12196_ses-E24129_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09726_ses-E16661_acq-1_run-1_bp-chest_vp-ll_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12115_ses-E24328_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09664_ses-E16566_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S11981_ses-E23460_run-2_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S11918_ses-E23073_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09540_ses-E16856_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09550_ses-E26569_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12091_ses-E25813_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S12064_ses-E25314_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09611_ses-E17478_acq-1_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S11898_ses-E25540_acq-1_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S11975_ses-E24577_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09713_ses-E16980_acq-1_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/COVID-19/sub-S09517_ses-E26487_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12149_ses-E24243_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12031_ses-E23634_run-1_bp-chest_vp-pa_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S09689_ses-E19803_run-1_bp-chest_vp-ap_dx,val,BIMCV,COVID-19
+val/COVID-19/sub-S12167_ses-E26455_run-1_bp-chest_vp-pa_cr,val,BIMCV,COVID-19
+val/Normal/Normal (10187),val,NIH,Normal
+val/Non-COVID/non_COVID (5231),val,NIH,Non-COVID
+val/Normal/Normal (6848),val,NIH,Normal
+val/Normal/Normal (900),val,NIH,Normal
+val/Non-COVID/non_COVID (5856),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5114),val,NIH,Non-COVID
+val/Normal/Normal (10081),val,NIH,Normal
+val/Normal/Normal (1182),val,NIH,Normal
+val/Normal/Normal (8103),val,NIH,Normal
+val/Non-COVID/non_COVID (6023),val,NIH,Non-COVID
+val/Normal/Normal (8014),val,NIH,Normal
+val/Normal/Normal (8147),val,NIH,Normal
+val/Normal/Normal (901),val,NIH,Normal
+val/Non-COVID/non_COVID (5950),val,NIH,Non-COVID
+val/Normal/Normal (10274),val,NIH,Normal
+val/Normal/Normal (1008),val,NIH,Normal
+val/Non-COVID/non_COVID (4887),val,NIH,Non-COVID
+val/Normal/Normal (8018),val,NIH,Normal
+val/Normal/Normal (1176),val,NIH,Normal
+val/Non-COVID/non_COVID (5536),val,NIH,Non-COVID
+val/Normal/Normal (8028),val,NIH,Normal
+val/Normal/Normal (800),val,NIH,Normal
+val/Normal/Normal (844),val,NIH,Normal
+val/Non-COVID/non_COVID (4994),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5468),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5050),val,NIH,Non-COVID
+val/Normal/Normal (1199),val,NIH,Normal
+val/Non-COVID/non_COVID (5104),val,NIH,Non-COVID
+val/Normal/Normal (647),val,NIH,Normal
+val/Normal/Normal (1041),val,NIH,Normal
+val/Non-COVID/non_COVID (5527),val,NIH,Non-COVID
+val/Normal/Normal (764),val,NIH,Normal
+val/Non-COVID/non_COVID (6144),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5201),val,NIH,Non-COVID
+val/Normal/Normal (1095),val,NIH,Normal
+val/Normal/Normal (850),val,NIH,Normal
+val/Non-COVID/non_COVID (6133),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5162),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5871),val,NIH,Non-COVID
+val/Normal/Normal (672),val,NIH,Normal
+val/Normal/Normal (876),val,NIH,Normal
+val/Normal/Normal (6702),val,NIH,Normal
+val/Normal/Normal (627),val,NIH,Normal
+val/Normal/Normal (1054),val,NIH,Normal
+val/Normal/Normal (783),val,NIH,Normal
+val/Normal/Normal (777),val,NIH,Normal
+val/Normal/Normal (692),val,NIH,Normal
+val/Normal/Normal (10190),val,NIH,Normal
+val/Normal/Normal (8165),val,NIH,Normal
+val/Normal/Normal (6681),val,NIH,Normal
+val/Non-COVID/non_COVID (5686),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5265),val,NIH,Non-COVID
+val/Normal/Normal (1261),val,NIH,Normal
+val/Normal/Normal (10236),val,NIH,Normal
+val/Normal/Normal (1347),val,NIH,Normal
+val/Normal/Normal (898),val,NIH,Normal
+val/Non-COVID/non_COVID (5765),val,NIH,Non-COVID
+val/Normal/Normal (1068),val,NIH,Normal
+val/Normal/Normal (805),val,NIH,Normal
+val/Non-COVID/non_COVID (5628),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5203),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5571),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5116),val,NIH,Non-COVID
+val/Normal/Normal (10222),val,NIH,Normal
+val/Non-COVID/non_COVID (5035),val,NIH,Non-COVID
+val/Normal/Normal (1205),val,NIH,Normal
+val/Normal/Normal (8117),val,NIH,Normal
+val/Non-COVID/non_COVID (5463),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5827),val,NIH,Non-COVID
+val/Normal/Normal (6661),val,NIH,Normal
+val/Normal/Normal (640),val,NIH,Normal
+val/Non-COVID/non_COVID (5474),val,NIH,Non-COVID
+val/Normal/Normal (10085),val,NIH,Normal
+val/Non-COVID/non_COVID (5996),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5160),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5485),val,NIH,Non-COVID
+val/Normal/Normal (1201),val,NIH,Normal
+val/Normal/Normal (889),val,NIH,Normal
+val/Normal/Normal (1131),val,NIH,Normal
+val/Normal/Normal (8142),val,NIH,Normal
+val/Non-COVID/non_COVID (6151),val,NIH,Non-COVID
+val/Normal/Normal (1153),val,NIH,Normal
+val/Non-COVID/non_COVID (5838),val,NIH,Non-COVID
+val/Normal/Normal (6706),val,NIH,Normal
+val/Normal/Normal (953),val,NIH,Normal
+val/Non-COVID/non_COVID (5751),val,NIH,Non-COVID
+val/Normal/Normal (698),val,NIH,Normal
+val/Normal/Normal (6862),val,NIH,Normal
+val/Normal/Normal (8197),val,NIH,Normal
+val/Non-COVID/non_COVID (5972),val,NIH,Non-COVID
+val/Normal/Normal (8217),val,NIH,Normal
+val/Non-COVID/non_COVID (5134),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5562),val,NIH,Non-COVID
+val/Normal/Normal (1341),val,NIH,Normal
+val/Non-COVID/non_COVID (5069),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (4946),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5534),val,NIH,Non-COVID
+val/Normal/Normal (989),val,NIH,Normal
+val/Normal/Normal (6662),val,NIH,Normal
+val/Non-COVID/non_COVID (4950),val,NIH,Non-COVID
+val/Normal/Normal (10083),val,NIH,Normal
+val/Non-COVID/non_COVID (5505),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5762),val,NIH,Non-COVID
+val/Normal/Normal (6875),val,NIH,Normal
+val/Non-COVID/non_COVID (5532),val,NIH,Non-COVID
+val/Normal/Normal (746),val,NIH,Normal
+val/Normal/Normal (6873),val,NIH,Normal
+val/Normal/Normal (8188),val,NIH,Normal
+val/Normal/Normal (646),val,NIH,Normal
+val/Normal/Normal (8201),val,NIH,Normal
+val/Non-COVID/non_COVID (5183),val,NIH,Non-COVID
+val/Normal/Normal (796),val,NIH,Normal
+val/Non-COVID/non_COVID (5912),val,NIH,Non-COVID
+val/Normal/Normal (6800),val,NIH,Normal
+val/Non-COVID/non_COVID (5352),val,NIH,Non-COVID
+val/Normal/Normal (8011),val,NIH,Normal
+val/Normal/Normal (7967),val,NIH,Normal
+val/Normal/Normal (6647),val,NIH,Normal
+val/Normal/Normal (986),val,NIH,Normal
+val/Normal/Normal (1213),val,NIH,Normal
+val/Normal/Normal (7971),val,NIH,Normal
+val/Non-COVID/non_COVID (6045),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5278),val,NIH,Non-COVID
+val/Normal/Normal (8125),val,NIH,Normal
+val/Non-COVID/non_COVID (5885),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (4902),val,NIH,Non-COVID
+val/Normal/Normal (6916),val,NIH,Normal
+val/Non-COVID/non_COVID (5496),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (4959),val,NIH,Non-COVID
+val/Normal/Normal (10159),val,NIH,Normal
+val/Non-COVID/non_COVID (5382),val,NIH,Non-COVID
+val/Normal/Normal (7959),val,NIH,Normal
+val/Normal/Normal (939),val,NIH,Normal
+val/Non-COVID/non_COVID (5330),val,NIH,Non-COVID
+val/Normal/Normal (1392),val,NIH,Normal
+val/Normal/Normal (10264),val,NIH,Normal
+val/Normal/Normal (6720),val,NIH,Normal
+val/Normal/Normal (1012),val,NIH,Normal
+val/Non-COVID/non_COVID (5232),val,NIH,Non-COVID
+val/Normal/Normal (1367),val,NIH,Normal
+val/Non-COVID/non_COVID (5194),val,NIH,Non-COVID
+val/Normal/Normal (734),val,NIH,Normal
+val/Non-COVID/non_COVID (5317),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5444),val,NIH,Non-COVID
+val/Normal/Normal (619),val,NIH,Normal
+val/Non-COVID/non_COVID (5619),val,NIH,Non-COVID
+val/Normal/Normal (759),val,NIH,Normal
+val/Normal/Normal (1275),val,NIH,Normal
+val/Non-COVID/non_COVID (5060),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (6118),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5404),val,NIH,Non-COVID
+val/Normal/Normal (1283),val,NIH,Normal
+val/Normal/Normal (10241),val,NIH,Normal
+val/Non-COVID/non_COVID (4927),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (4943),val,NIH,Non-COVID
+val/Normal/Normal (6637),val,NIH,Normal
+val/Non-COVID/non_COVID (5526),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5206),val,NIH,Non-COVID
+val/Normal/Normal (8023),val,NIH,Normal
+val/Normal/Normal (10140),val,NIH,Normal
+val/Normal/Normal (10113),val,NIH,Normal
+val/Non-COVID/non_COVID (5217),val,NIH,Non-COVID
+val/Normal/Normal (6678),val,NIH,Normal
+val/Non-COVID/non_COVID (5877),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5307),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5549),val,NIH,Non-COVID
+val/Normal/Normal (8169),val,NIH,Normal
+val/Normal/Normal (8180),val,NIH,Normal
+val/Normal/Normal (658),val,NIH,Normal
+val/Normal/Normal (10249),val,NIH,Normal
+val/Non-COVID/non_COVID (5567),val,NIH,Non-COVID
+val/Normal/Normal (8081),val,NIH,Normal
+val/Normal/Normal (1253),val,NIH,Normal
+val/Non-COVID/non_COVID (5367),val,NIH,Non-COVID
+val/Normal/Normal (10019),val,NIH,Normal
+val/Normal/Normal (1237),val,NIH,Normal
+val/Normal/Normal (760),val,NIH,Normal
+val/Normal/Normal (7958),val,NIH,Normal
+val/Non-COVID/non_COVID (5204),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5933),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5333),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5712),val,NIH,Non-COVID
+val/Normal/Normal (6717),val,NIH,Normal
+val/Non-COVID/non_COVID (5185),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5127),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5961),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (4912),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (6132),val,NIH,Non-COVID
+val/Normal/Normal (8170),val,NIH,Normal
+val/Non-COVID/non_COVID (5384),val,NIH,Non-COVID
+val/Normal/Normal (10089),val,NIH,Normal
+val/Non-COVID/non_COVID (5213),val,NIH,Non-COVID
+val/Normal/Normal (8222),val,NIH,Normal
+val/Non-COVID/non_COVID (6106),val,NIH,Non-COVID
+val/Non-COVID/non_COVID (5629),val,NIH,Non-COVID
+val/Normal/Normal (1058),val,NIH,Normal
+val/Non-COVID/non_COVID (5520),val,NIH,Non-COVID
+val/Normal/Normal (929),val,NIH,Normal
+val/Non-COVID/non_COVID (5656),val,NIH,Non-COVID
+val/Normal/Normal (1264),val,NIH,Normal
+val/Non-COVID/non_COVID (11056),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10654),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10905),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11184),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11029),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11093),val,Kermany,Non-COVID
+val/Normal/Normal (9898),val,Kermany,Normal
+val/Non-COVID/non_COVID (10790),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10941),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10616),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10853),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11072),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11162),val,Kermany,Non-COVID
+val/Normal/Normal (9862),val,Kermany,Normal
+val/Non-COVID/non_COVID (10839),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10889),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10680),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11042),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10882),val,Kermany,Non-COVID
+val/Normal/Normal (9891),val,Kermany,Normal
+val/Non-COVID/non_COVID (10777),val,Kermany,Non-COVID
+val/Normal/Normal (9785),val,Kermany,Normal
+val/Non-COVID/non_COVID (10876),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11028),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10637),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10947),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10969),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10713),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10732),val,Kermany,Non-COVID
+val/Normal/Normal (9776),val,Kermany,Normal
+val/Non-COVID/non_COVID (10715),val,Kermany,Non-COVID
+val/Normal/Normal (9859),val,Kermany,Normal
+val/Non-COVID/non_COVID (10612),val,Kermany,Non-COVID
+val/Normal/Normal (9790),val,Kermany,Normal
+val/Normal/Normal (9841),val,Kermany,Normal
+val/Non-COVID/non_COVID (10663),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10942),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10930),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10954),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10873),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11054),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11059),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11076),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11034),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10944),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11057),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10936),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10634),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10859),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11167),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11192),val,Kermany,Non-COVID
+val/Normal/Normal (9813),val,Kermany,Normal
+val/Non-COVID/non_COVID (10709),val,Kermany,Non-COVID
+val/Normal/Normal (9810),val,Kermany,Normal
+val/Non-COVID/non_COVID (10911),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10950),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10788),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11145),val,Kermany,Non-COVID
+val/Normal/Normal (9783),val,Kermany,Normal
+val/Non-COVID/non_COVID (10869),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10716),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10958),val,Kermany,Non-COVID
+val/Normal/Normal (9852),val,Kermany,Normal
+val/Non-COVID/non_COVID (11043),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10998),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10771),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11118),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10910),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11187),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10750),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10649),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10749),val,Kermany,Non-COVID
+val/Normal/Normal (9807),val,Kermany,Normal
+val/Non-COVID/non_COVID (10664),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11124),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11064),val,Kermany,Non-COVID
+val/Normal/Normal (9780),val,Kermany,Normal
+val/Normal/Normal (9829),val,Kermany,Normal
+val/Non-COVID/non_COVID (11127),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10924),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10624),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11066),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10730),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10620),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10980),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10704),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11135),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10655),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10640),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10946),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11080),val,Kermany,Non-COVID
+val/Normal/Normal (9808),val,Kermany,Normal
+val/Non-COVID/non_COVID (10689),val,Kermany,Non-COVID
+val/Normal/Normal (9831),val,Kermany,Normal
+val/Non-COVID/non_COVID (10633),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10844),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10921),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10742),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10676),val,Kermany,Non-COVID
+val/Normal/Normal (9799),val,Kermany,Normal
+val/Non-COVID/non_COVID (11050),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10671),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11096),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10860),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10993),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10677),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11082),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10927),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10904),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10893),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11100),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11068),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10952),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10684),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10761),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10821),val,Kermany,Non-COVID
+val/Normal/Normal (9836),val,Kermany,Normal
+val/Non-COVID/non_COVID (10639),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10699),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11104),val,Kermany,Non-COVID
+val/Normal/Normal (9887),val,Kermany,Normal
+val/Non-COVID/non_COVID (10691),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10995),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10797),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11137),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10915),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10710),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11005),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10626),val,Kermany,Non-COVID
+val/Normal/Normal (9846),val,Kermany,Normal
+val/Non-COVID/non_COVID (11084),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10863),val,Kermany,Non-COVID
+val/Normal/Normal (9835),val,Kermany,Normal
+val/Non-COVID/non_COVID (10765),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11107),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10855),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11038),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10725),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10858),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10681),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11046),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11159),val,Kermany,Non-COVID
+val/Normal/Normal (9816),val,Kermany,Normal
+val/Normal/Normal (9873),val,Kermany,Normal
+val/Non-COVID/non_COVID (10783),val,Kermany,Non-COVID
+val/Normal/Normal (9861),val,Kermany,Normal
+val/Non-COVID/non_COVID (10737),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10728),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10623),val,Kermany,Non-COVID
+val/Normal/Normal (9777),val,Kermany,Normal
+val/Non-COVID/non_COVID (10619),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10656),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11123),val,Kermany,Non-COVID
+val/Normal/Normal (9772),val,Kermany,Normal
+val/Non-COVID/non_COVID (10943),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10721),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10808),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10840),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11021),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10682),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10630),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10743),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11083),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11089),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10874),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10791),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10660),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10804),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10705),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10967),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11175),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10933),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11117),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10658),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10883),val,Kermany,Non-COVID
+val/Normal/Normal (9842),val,Kermany,Normal
+val/Non-COVID/non_COVID (10886),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11097),val,Kermany,Non-COVID
+val/Normal/Normal (9843),val,Kermany,Normal
+val/Non-COVID/non_COVID (10719),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11036),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10961),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10806),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10900),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10636),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10800),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11153),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10685),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11016),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10880),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10687),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10968),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10794),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11013),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10795),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10878),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10703),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10782),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (11149),val,Kermany,Non-COVID
+val/Non-COVID/non_COVID (10820),val,Kermany,Non-COVID
